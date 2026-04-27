@@ -1,0 +1,3 @@
+2022-07-01 11:22:21,018 (ApAuthenticationController.java:106) user=kitajima has role=alphaUser
+2022-07-01 11:22:21,023 (AcStartBLogic.java:96) ユーザ：kitajima ログイン
+2022-07-01 11:23:17,224 (AcStartBLogic.java:96) ユーザ：kitajima ログイン

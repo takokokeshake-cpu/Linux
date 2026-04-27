@@ -1,0 +1,92 @@
+[2022/07/24 13:08:45 312][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/07/24 13:08:45 317][INFO][ApAuthenticationController] user=yohira has role=alphaDirector
+[2022/07/24 13:08:45 317][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/07/24 13:08:45 318][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/24 13:08:45 319][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@3b5f2049}
+[2022/07/24 13:08:45 319][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/24 13:08:45 319][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/24 13:08:45 319][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/07/24 13:08:45 319][DEBUG][AcStartBLogic] ユーザ:yohira
+[2022/07/24 13:08:45 320][DEBUG][AcStartBLogic] ロール:4
+[2022/07/24 13:08:45 320][DEBUG][Connection] {conn-112453} Connection
+[2022/07/24 13:08:45 321][DEBUG][Connection] {conn-112453} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/07/24 13:08:45 322][DEBUG][PreparedStatement] {pstm-112454} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/07/24 13:08:45 322][DEBUG][PreparedStatement] {pstm-112454} Parameters: [yohira]
+[2022/07/24 13:08:45 322][DEBUG][PreparedStatement] {pstm-112454} Types: [java.lang.String]
+[2022/07/24 13:08:45 325][DEBUG][ResultSet] {rset-112455} ResultSet
+[2022/07/24 13:08:45 325][DEBUG][ResultSet] {rset-112455} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/07/24 13:08:45 325][DEBUG][ResultSet] {rset-112455} Result: [1, yohira, 大平 康浩, 8, 2022-07-21 22:24:30.0]
+[2022/07/24 13:08:45 326][DEBUG][AcStartBLogic] SCODE:1
+[2022/07/24 13:08:45 326][DEBUG][AcStartBLogic] ユーザID:yohira
+[2022/07/24 13:08:45 326][DEBUG][AcStartBLogic] ユーザName:大平 康浩
+[2022/07/24 13:08:45 326][DEBUG][AcStartBLogic] ユーザAuth:8
+[2022/07/24 13:08:45 327][DEBUG][Connection] {conn-112456} Connection
+[2022/07/24 13:08:45 327][DEBUG][Connection] {conn-112456} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/07/24 13:08:45 328][DEBUG][PreparedStatement] {pstm-112457} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/07/24 13:08:45 328][DEBUG][PreparedStatement] {pstm-112457} Parameters: [yohira]
+[2022/07/24 13:08:45 328][DEBUG][PreparedStatement] {pstm-112457} Types: [java.lang.String]
+[2022/07/24 13:08:45 335][INFO][AcStartBLogic] ユーザ：yohira ログイン
+[2022/07/24 13:08:45 335][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/07/24 13:08:45 335][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/24 13:08:50 033][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_custList_schBLC.do
+[2022/07/24 13:08:50 034][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.customer.AcCustListForm@2cde6242, {r=[Ljava.lang.String;@5647ae67, option=[Ljava.lang.String;@17158873})
+[2022/07/24 13:08:50 035][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/24 13:08:50 035][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/24 13:08:50 035][WARN][ValidatorResources] Form '/ac_custList_schBLC' not found for locale 'ja'
+[2022/07/24 13:08:50 035][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_custList_schBLC] ***
+[2022/07/24 13:08:50 036][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/24 13:08:50 036][DEBUG][ApBLogicAction] BLogicParams:{startIndex=null, row=10, uvo=jp.co.alphacmc.alphaact.common.ApUVO@3b5f2049, option=0}
+[2022/07/24 13:08:50 036][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/24 13:08:50 036][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/24 13:08:50 036][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/24 13:08:50 036][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/24 13:08:50 037][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/24 13:08:50 037][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/24 13:08:50 037][DEBUG][Connection] {conn-112458} Connection
+[2022/07/24 13:08:50 037][DEBUG][Connection] {conn-112458} Preparing Statement:       SELECT        COUNT(*)      FROM        (         SELECT           CONTRACTOR_NO,           CONTRACTOR_NAME,           CONTRACTOR_NICK,        TO_CHAR(CONTRACTOR_START, 'yyyy/mm/dd') as CONTRACTOR_START,        CONTRACTOR_MEMO,        SLEEP         FROM        ALP_CONTRACTOR      WHERE              SLEEP = 0                  ORDER BY        CONTRACTOR_NO DESC     )    
+[2022/07/24 13:08:50 038][DEBUG][PreparedStatement] {pstm-112459} Executing Statement:       SELECT        COUNT(*)      FROM        (         SELECT           CONTRACTOR_NO,           CONTRACTOR_NAME,           CONTRACTOR_NICK,        TO_CHAR(CONTRACTOR_START, 'yyyy/mm/dd') as CONTRACTOR_START,        CONTRACTOR_MEMO,        SLEEP         FROM        ALP_CONTRACTOR      WHERE              SLEEP = 0                  ORDER BY        CONTRACTOR_NO DESC     )    
+[2022/07/24 13:08:50 038][DEBUG][PreparedStatement] {pstm-112459} Parameters: []
+[2022/07/24 13:08:50 038][DEBUG][PreparedStatement] {pstm-112459} Types: []
+[2022/07/24 13:08:50 040][DEBUG][ResultSet] {rset-112460} ResultSet
+[2022/07/24 13:08:50 040][DEBUG][ResultSet] {rset-112460} Header: [COUNT(*)]
+[2022/07/24 13:08:50 041][DEBUG][ResultSet] {rset-112460} Result: [86]
+[2022/07/24 13:08:50 041][DEBUG][Connection] {conn-112461} Connection
+[2022/07/24 13:08:50 042][DEBUG][Connection] {conn-112461} Preparing Statement:       SELECT        CONTRACTOR_NO,        CONTRACTOR_NAME,        CONTRACTOR_NICK,     TO_CHAR(CONTRACTOR_START, 'yyyy/mm/dd') as CONTRACTOR_START,     CONTRACTOR_MEMO,     SLEEP      FROM     ALP_CONTRACTOR   WHERE        SLEEP = 0         ORDER BY     CONTRACTOR_NO DESC   
+[2022/07/24 13:08:50 043][DEBUG][PreparedStatement] {pstm-112462} Executing Statement:       SELECT        CONTRACTOR_NO,        CONTRACTOR_NAME,        CONTRACTOR_NICK,     TO_CHAR(CONTRACTOR_START, 'yyyy/mm/dd') as CONTRACTOR_START,     CONTRACTOR_MEMO,     SLEEP      FROM     ALP_CONTRACTOR   WHERE        SLEEP = 0         ORDER BY     CONTRACTOR_NO DESC   
+[2022/07/24 13:08:50 043][DEBUG][PreparedStatement] {pstm-112462} Parameters: []
+[2022/07/24 13:08:50 043][DEBUG][PreparedStatement] {pstm-112462} Types: []
+[2022/07/24 13:08:50 046][DEBUG][ResultSet] {rset-112463} ResultSet
+[2022/07/24 13:08:50 046][DEBUG][ResultSet] {rset-112463} Header: [CONTRACTOR_NO, CONTRACTOR_NAME, CONTRACTOR_NICK, CONTRACTOR_START, CONTRACTOR_MEMO, SLEEP]
+[2022/07/24 13:08:50 046][DEBUG][ResultSet] {rset-112463} Result: [C2096, 株式会社ステラネット, ステラネット, 2022/06/01, 103-0011
+東京都中央区日本橋大伝馬町9-6韮澤ビル4F
+株式会社ステラネット
+代表取締役　髙橋　敦子, 0]
+[2022/07/24 13:08:50 047][DEBUG][ResultSet] {rset-112463} Result: [C2095, 株式会社エービーシー・ジャパン, エービーシー・ジャパン, 2022/05/26, 名古屋市中区丸の内一丁目4番12号
+株式会社エービーシー・ジャパン
+代表取締役　竹内一浩, 0]
+[2022/07/24 13:08:50 047][DEBUG][ResultSet] {rset-112463} Result: [C2094, 新日本システック株式会社, 新日本システック, 2022/01/01, 〒103－0004
+東京都中央区東日本橋1-2-6
+新日本システック株式会社
+代表取締役社長　治田　利男, 0]
+[2022/07/24 13:08:50 047][DEBUG][ResultSet] {rset-112463} Result: [C2093, 株式会社グリーンウェイズ, グリーンウェイズ, 2021/09/23, 【本社】
+〒171-0022
+東京都豊島区南池袋1丁目19番12号 山の手ビル東館10F
+TEL：03-3981-5055　FAX：03-6912-5601
+, 0]
+[2022/07/24 13:08:50 048][DEBUG][ResultSet] {rset-112463} Result: [C2092, 金井塚　栄, 金井塚　栄, 2021/06/01, 金井塚栄, 0]
+[2022/07/24 13:08:50 048][DEBUG][ResultSet] {rset-112463} Result: [C2091, 山本　大亮, 山本　大亮, 2021/03/01, 山本　大亮（やまもと　だいすけ）
+連絡先：yamamotodin@gmail.com, 0]
+[2022/07/24 13:08:50 048][DEBUG][ResultSet] {rset-112463} Result: [C2090, 大川　智幸, 大川　智幸, 2021/04/01, 大川　智幸：okawat@alphacmc.co.jp, 0]
+[2022/07/24 13:08:50 049][DEBUG][ResultSet] {rset-112463} Result: [C2089, 野村　友也, 野村　友也, 2020/12/01, 野村　友也
+神奈川県相模原市南区豊町1-10
+Funnyterms101号室, 0]
+[2022/07/24 13:08:50 049][DEBUG][ResultSet] {rset-112463} Result: [C2087, 安達　民夫, 安達　民夫, 2020/04/01, 個人事業主, 0]
+[2022/07/24 13:08:50 049][DEBUG][ResultSet] {rset-112463} Result: [C2086, 鷺　章, 鷺　章, 2020/04/01, 個人事業主, 0]
+[2022/07/24 13:08:50 050][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/24 13:08:50 050][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/24 13:08:50 050][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/24 13:08:50 077][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_custListSCR.do
+[2022/07/24 13:08:50 078][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.customer.AcCustListForm@2cde6242, {})
+[2022/07/24 13:08:50 078][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/24 13:08:50 079][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/24 13:08:53 829][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/menu.do

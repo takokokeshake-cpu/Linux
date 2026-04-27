@@ -1,0 +1,6 @@
+2022-07-12 10:15:29,705 (ApAuthenticationController.java:106) user=yohei has role=alphaUser
+2022-07-12 10:15:29,709 (AcStartBLogic.java:96) ユーザ：yohei ログイン
+2022-07-12 10:15:35,021 (AcStartBLogic.java:96) ユーザ：yohei ログイン
+2022-07-12 10:17:54,257 (AcStartBLogic.java:96) ユーザ：yohei ログイン
+2022-07-12 10:18:00,483 (AcStartBLogic.java:96) ユーザ：yohei ログイン
+2022-07-12 10:18:10,592 (AcStartBLogic.java:96) ユーザ：yohei ログイン

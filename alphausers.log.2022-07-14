@@ -1,0 +1,6 @@
+2022-07-14 23:19:08,608 (ApAuthenticationController.java:106) user=kawakami has role=alphaUser
+2022-07-14 23:19:08,614 (AcStartBLogic.java:96) ユーザ：kawakami ログイン
+2022-07-14 23:19:16,602 (ValidatorResources.java:511) Form '/userSDPreBLC' not found for locale 'ja'
+2022-07-14 23:19:16,613 (SalaryDetailPreBLogic.java:98) RequestURL=http://alphaweb.alphacmc.com/alphausers/userSDPreBLC.do
+2022-07-14 23:19:16,614 (SalaryDetailPreBLogic.java:98) RequestURL=http://alphaweb.alphacmc.com/alphausers/userSDPreBLC.do
+2022-07-14 23:19:16,630 (ValidatorResources.java:511) Form '/userSDDLSCR' not found for locale 'ja'

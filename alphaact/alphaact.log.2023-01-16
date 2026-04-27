@@ -1,0 +1,734 @@
+[2023/01/16 17:04:54 004][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2023/01/16 17:04:54 006][INFO][ApAuthenticationController] user=iizukak has role=alphaAccount
+[2023/01/16 17:04:54 006][INFO][ApAuthenticationController] user=iizukak has role=alphaUser
+[2023/01/16 17:04:54 006][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2023/01/16 17:04:54 006][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:04:54 007][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a}
+[2023/01/16 17:04:54 007][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:04:54 007][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:04:54 007][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2023/01/16 17:04:54 007][DEBUG][AcStartBLogic] ユーザ:iizukak
+[2023/01/16 17:04:54 007][DEBUG][AcStartBLogic] ロール:3
+[2023/01/16 17:04:54 007][DEBUG][Connection] {conn-134079} Connection
+[2023/01/16 17:04:54 007][DEBUG][Connection] {conn-134079} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2023/01/16 17:04:54 008][DEBUG][PreparedStatement] {pstm-134080} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2023/01/16 17:04:54 008][DEBUG][PreparedStatement] {pstm-134080} Parameters: [iizukak]
+[2023/01/16 17:04:54 008][DEBUG][PreparedStatement] {pstm-134080} Types: [java.lang.String]
+[2023/01/16 17:04:54 012][DEBUG][ResultSet] {rset-134081} ResultSet
+[2023/01/16 17:04:54 012][DEBUG][ResultSet] {rset-134081} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2023/01/16 17:04:54 013][DEBUG][ResultSet] {rset-134081} Result: [111, iizukak, 飯塚 恵子, 2, 2023-01-06 01:09:05.0]
+[2023/01/16 17:04:54 013][DEBUG][AcStartBLogic] SCODE:111
+[2023/01/16 17:04:54 013][DEBUG][AcStartBLogic] ユーザID:iizukak
+[2023/01/16 17:04:54 013][DEBUG][AcStartBLogic] ユーザName:飯塚 恵子
+[2023/01/16 17:04:54 014][DEBUG][AcStartBLogic] ユーザAuth:2
+[2023/01/16 17:04:54 014][DEBUG][Connection] {conn-134082} Connection
+[2023/01/16 17:04:54 014][DEBUG][Connection] {conn-134082} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2023/01/16 17:04:54 014][DEBUG][PreparedStatement] {pstm-134083} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2023/01/16 17:04:54 014][DEBUG][PreparedStatement] {pstm-134083} Parameters: [iizukak]
+[2023/01/16 17:04:54 015][DEBUG][PreparedStatement] {pstm-134083} Types: [java.lang.String]
+[2023/01/16 17:04:54 018][INFO][AcStartBLogic] ユーザ：iizukak ログイン
+[2023/01/16 17:04:54 018][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2023/01/16 17:04:54 018][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:01 649][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:05:01 651][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {r=[Ljava.lang.String;@96141a0, startIndex=[Ljava.lang.String;@7cedcf0, bill_type=[Ljava.lang.String;@7177ec1e, add_bill_no=[Ljava.lang.String;@561dd0a5, option=[Ljava.lang.String;@55f2f787})
+[2023/01/16 17:05:01 651][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:05:01 651][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:01 651][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:05:01 652][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:01 652][DEBUG][ConvertUtils] Convert string '' to class 'java.lang.String'
+[2023/01/16 17:05:01 652][DEBUG][StringConverter] Converting 'String' value '' to type 'String'
+[2023/01/16 17:05:01 652][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:05:01 652][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:01 652][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:05:01 652][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:05:01 653][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:05:01 653][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, bill_date=null, search_ym=null, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=0}
+[2023/01/16 17:05:01 653][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:01 653][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:05:01 653][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:05:01 653][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:05:01 653][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:05:01 653][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:05:01 654][DEBUG][Connection] {conn-134084} Connection
+[2023/01/16 17:05:01 654][DEBUG][Connection] {conn-134084} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:05:01 654][DEBUG][PreparedStatement] {pstm-134085} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:05:01 654][DEBUG][PreparedStatement] {pstm-134085} Parameters: [0, 0, 0, 0, null]
+[2023/01/16 17:05:01 654][DEBUG][PreparedStatement] {pstm-134085} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, null]
+[2023/01/16 17:05:01 659][DEBUG][ResultSet] {rset-134086} ResultSet
+[2023/01/16 17:05:01 659][DEBUG][ResultSet] {rset-134086} Header: [COUNT(*)]
+[2023/01/16 17:05:01 659][DEBUG][ResultSet] {rset-134086} Result: [3]
+[2023/01/16 17:05:01 660][DEBUG][Connection] {conn-134087} Connection
+[2023/01/16 17:05:01 660][DEBUG][Connection] {conn-134087} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:05:01 660][DEBUG][PreparedStatement] {pstm-134088} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:05:01 660][DEBUG][PreparedStatement] {pstm-134088} Parameters: [0, 0, 0, 0, null]
+[2023/01/16 17:05:01 660][DEBUG][PreparedStatement] {pstm-134088} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, null]
+[2023/01/16 17:05:01 668][DEBUG][ResultSet] {rset-134089} ResultSet
+[2023/01/16 17:05:01 668][DEBUG][ResultSet] {rset-134089} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:05:01 669][DEBUG][ResultSet] {rset-134089} Result: [B2218C0002, T2218C00, データ推進室DPM1部_Crois体制移行_別宮(22/07-22/09), 0, 2022/08/31, 2022/10/14, null, 880000, null, 1, 御請求書（2022年8月_アルファ_別宮).pdf]
+[2023/01/16 17:05:01 669][DEBUG][ResultSet] {rset-134089} Result: [B2219D0001, T2219D00, CiMA運用データ基盤222_佐藤(22/08-22/09), 0, 2022/08/31, 2022/10/17, null, 277200, null, 1, 御請求書（2022年8月_アルファ_日本テクノウエア).pdf]
+[2023/01/16 17:05:01 669][DEBUG][ResultSet] {rset-134089} Result: [B221910001, T2219100, 光回線サービスに関連する基幹業務システム開発_西野宮(22/08-22/08), 0, 2022/08/31, 2022/10/07, null, 627000, null, 1, 御請求書（2022年8月_光回線サービス).pdf]
+[2023/01/16 17:05:01 669][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:05:01 669][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:05:01 669][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:01 689][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:05:01 690][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:05:01 690][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:01 690][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:01 690][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:01 690][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:38 835][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListDSP.do
+[2023/01/16 17:05:38 836][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@2f1224d5, r=[Ljava.lang.String;@2b2da5ef, search_ym=[Ljava.lang.String;@6e2f2eee, bill_type=[Ljava.lang.String;@6181b482, forward_search.y=[Ljava.lang.String;@5f0b00eb, forward_search.x=[Ljava.lang.String;@194fc438, option=[Ljava.lang.String;@e00d1a1})
+[2023/01/16 17:05:38 836][DEBUG][ConvertUtils] Convert string 'T2218C00' to class 'java.lang.String'
+[2023/01/16 17:05:38 836][DEBUG][StringConverter] Converting 'String' value 'T2218C00' to type 'String'
+[2023/01/16 17:05:38 837][DEBUG][ConvertUtils] Convert string '2021/07/30' to class 'java.lang.String'
+[2023/01/16 17:05:38 837][DEBUG][StringConverter] Converting 'String' value '2021/07/30' to type 'String'
+[2023/01/16 17:05:38 837][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:05:38 837][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:38 837][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:05:38 838][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:05:38 838][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@24b6f39, r=[Ljava.lang.String;@a4e2b08, search_ym=[Ljava.lang.String;@22a5107f, bill_type=[Ljava.lang.String;@575f6a77, forward_search.y=[Ljava.lang.String;@eb4e502, forward_search.x=[Ljava.lang.String;@75d999b7, option=[Ljava.lang.String;@7f75599b})
+[2023/01/16 17:05:38 838][DEBUG][ConvertUtils] Convert string 'T2218C00' to class 'java.lang.String'
+[2023/01/16 17:05:38 838][DEBUG][StringConverter] Converting 'String' value 'T2218C00' to type 'String'
+[2023/01/16 17:05:38 838][DEBUG][ConvertUtils] Convert string '2021/07/30' to class 'java.lang.String'
+[2023/01/16 17:05:38 838][DEBUG][StringConverter] Converting 'String' value '2021/07/30' to type 'String'
+[2023/01/16 17:05:38 838][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:05:38 839][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:38 839][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:05:38 839][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:05:38 839][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:05:38 839][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:05:38 839][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:05:38 840][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, bill_date=null, search_ym=2021/07/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:05:38 840][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:38 840][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:05:38 840][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:05:38 840][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:05:38 840][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:05:38 840][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:05:38 840][DEBUG][Connection] {conn-134090} Connection
+[2023/01/16 17:05:38 841][DEBUG][Connection] {conn-134090} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:05:38 841][DEBUG][PreparedStatement] {pstm-134091} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:05:38 841][DEBUG][PreparedStatement] {pstm-134091} Parameters: [0, 1, 0, 1, 2021/07/30]
+[2023/01/16 17:05:38 841][DEBUG][PreparedStatement] {pstm-134091} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:05:38 845][DEBUG][ResultSet] {rset-134092} ResultSet
+[2023/01/16 17:05:38 845][DEBUG][ResultSet] {rset-134092} Header: [COUNT(*)]
+[2023/01/16 17:05:38 845][DEBUG][ResultSet] {rset-134092} Result: [645]
+[2023/01/16 17:05:38 846][DEBUG][Connection] {conn-134093} Connection
+[2023/01/16 17:05:38 846][DEBUG][Connection] {conn-134093} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:05:38 846][DEBUG][PreparedStatement] {pstm-134094} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:05:38 846][DEBUG][PreparedStatement] {pstm-134094} Parameters: [0, 1, 0, 1, 2021/07/30]
+[2023/01/16 17:05:38 846][DEBUG][PreparedStatement] {pstm-134094} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:05:38 856][DEBUG][ResultSet] {rset-134095} ResultSet
+[2023/01/16 17:05:38 856][DEBUG][ResultSet] {rset-134095} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:05:38 856][DEBUG][ResultSet] {rset-134095} Result: [B2214C0004, T2214C00, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎(22/04-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 836000, null, 1, 202208_業務完了報告書（月額払用）新様式_全オン保守.pdf]
+[2023/01/16 17:05:38 856][DEBUG][ResultSet] {rset-134095} Result: [B221120006, T2211200, NCB仮想基盤増設対応(AC836)_澤田(22/03-22/08), 0, 2022/08/31, 2022/09/30, 2022/09/30, 847000, null, 1, NTTDフロンティア（AC836）202208.pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221530004, T2215300, きらやかAP開発に関するSES契約_北谷・小林(22/05-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 500500, null, 1, 業務完了報告書（時間単金）きらやかAP開発に関するSES契約（202208）.pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221600002, T2216000, CSIRT業務に関する技術支援IR16(派遣)_神山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 874192, null, 1, 請求書（2022年8月_神山).pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221610002, T2216100, 地銀クラウド統合PF3期対応(AC810)_安藤(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 792000, null, 1, NTTDフロンティア（AC810）202208.pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221620002, T2216200, 一体課税システム更改2022年(AC811)_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 396000, null, 1, NTTDフロンティア（AC811）202208.pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221630002, T2216300, BeSTAcloud　AMLフィルタ更改基盤対応（AC812）_北森(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 792000, null, 1, NTTDフロンティア（AC812）202208.pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221640002, T2216400, 地銀クラウド統合PF4期対応（AC813）_白川(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 801700, null, 1, NTTDフロンティア（AC813）202208.pdf]
+[2023/01/16 17:05:38 857][DEBUG][ResultSet] {rset-134095} Result: [B221650002, T2216500, 一体課税維持2022年2Q(AC814)_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 118800, null, 1, NTTDフロンティア（AC814）202208.pdf]
+[2023/01/16 17:05:38 858][DEBUG][ResultSet] {rset-134095} Result: [B221660002, T2216600, 地銀クラウド維持2022年2Q（AC815）_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 198000, null, 1, NTTDフロンティア（AC815）202208.pdf]
+[2023/01/16 17:05:38 858][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:05:38 858][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:05:38 858][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:38 930][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:05:38 930][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:05:38 931][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:38 931][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:38 931][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:05:38 931][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:05:55 810][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:05:55 810][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {startIndex=[Ljava.lang.String;@2dd30466, row=[Ljava.lang.String;@46db18e5})
+[2023/01/16 17:05:55 810][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:05:55 811][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:05:55 811][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:05:55 811][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:05:55 811][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:05:55 811][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:05:55 811][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:05:55 811][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, bill_date=null, search_ym=2021/07/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:05:55 811][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:55 811][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:05:55 812][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:05:55 812][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:05:55 812][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:05:55 812][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:05:55 812][DEBUG][Connection] {conn-134096} Connection
+[2023/01/16 17:05:55 812][DEBUG][Connection] {conn-134096} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:05:55 812][DEBUG][PreparedStatement] {pstm-134097} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:05:55 812][DEBUG][PreparedStatement] {pstm-134097} Parameters: [0, 1, 0, 1, 2021/07/30]
+[2023/01/16 17:05:55 813][DEBUG][PreparedStatement] {pstm-134097} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:05:55 814][DEBUG][ResultSet] {rset-134098} ResultSet
+[2023/01/16 17:05:55 814][DEBUG][ResultSet] {rset-134098} Header: [COUNT(*)]
+[2023/01/16 17:05:55 814][DEBUG][ResultSet] {rset-134098} Result: [645]
+[2023/01/16 17:05:55 814][DEBUG][Connection] {conn-134099} Connection
+[2023/01/16 17:05:55 815][DEBUG][Connection] {conn-134099} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:05:55 815][DEBUG][PreparedStatement] {pstm-134100} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:05:55 815][DEBUG][PreparedStatement] {pstm-134100} Parameters: [0, 1, 0, 1, 2021/07/30]
+[2023/01/16 17:05:55 815][DEBUG][PreparedStatement] {pstm-134100} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:05:55 819][DEBUG][ResultSet] {rset-134101} ResultSet
+[2023/01/16 17:05:55 819][DEBUG][ResultSet] {rset-134101} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:05:55 819][DEBUG][ResultSet] {rset-134101} Result: [B221670002, T2216700, 地銀共同基盤維持2022年2Q(AC816)_小宮・河合(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1694000, null, 1, NTTDフロンティア（AC816）202208.pdf]
+[2023/01/16 17:05:55 819][DEBUG][ResultSet] {rset-134101} Result: [B2216C0003, T2216C00, ＳＩＥＭシステム検証業務2_神宮司(22/06-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 849750, null, 1, 請求書（2022年8月_神宮司）.pdf]
+[2023/01/16 17:05:55 819][DEBUG][ResultSet] {rset-134101} Result: [B2216D0002, T2216D00, ＳＩＥＭシステム検証業務1_那須(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 815100, null, 1, 請求書（2022年8月_那須）.pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B2216E0002, T2216E00, Airプラットフォーム業務支援(委託業務)_川名・山下(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1919808, null, 1, 業務完了報告書・作業報告書（アルファ_Airプラットフォーム_2022年8月）.pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B2216F0002, T2216F00, Florida維持保守FY22Q2に関するSES契約_小澤・鷺・亀井・小幡(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 3432000, null, 1, 202208業務完了報告書・作業報告書_Florida維持保守FY22Q2に関するSES契約.pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B221700002, T2217000, 分散系、STELLA、Bcに関する技術支援2Q_水落チーム(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 6374823, null, 1, 分散系202208.pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B221710002, T2217100, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 792000, null, 1, 202208人月単価業務完了報告書(STELLA).pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B221720002, T2217200, SCBC基盤維持2022年2Q(AC817)_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 79200, null, 1, NTTDフロンティア（AC817）202208.pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B221750002, T2217500, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下・梅澤(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 748000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:05:55 820][DEBUG][ResultSet] {rset-134101} Result: [B221770002, T2217700, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 903760, null, 1, 請求書（2022年8月_山本）.pdf]
+[2023/01/16 17:05:55 821][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:05:55 821][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:05:55 821][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:05:55 855][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:05:55 855][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:05:55 856][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:55 856][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:05:55 856][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:05:55 856][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:02 933][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListDSP.do
+[2023/01/16 17:06:02 934][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@5b329e8c, r=[Ljava.lang.String;@308ebb10, search_ym=[Ljava.lang.String;@59cb5469, bill_type=[Ljava.lang.String;@28af370d, forward_search.y=[Ljava.lang.String;@67261a6a, forward_search.x=[Ljava.lang.String;@22b56ba5, option=[Ljava.lang.String;@215e1b86})
+[2023/01/16 17:06:02 934][DEBUG][ConvertUtils] Convert string 'T2216700' to class 'java.lang.String'
+[2023/01/16 17:06:02 934][DEBUG][StringConverter] Converting 'String' value 'T2216700' to type 'String'
+[2023/01/16 17:06:02 934][DEBUG][ConvertUtils] Convert string '2021/07/30' to class 'java.lang.String'
+[2023/01/16 17:06:02 934][DEBUG][StringConverter] Converting 'String' value '2021/07/30' to type 'String'
+[2023/01/16 17:06:02 935][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:02 935][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 935][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:02 935][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 935][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@709847ff, r=[Ljava.lang.String;@27baf6cc, search_ym=[Ljava.lang.String;@2edb49dd, bill_type=[Ljava.lang.String;@7f08e5ab, forward_search.y=[Ljava.lang.String;@4d1df20a, forward_search.x=[Ljava.lang.String;@3d6171f3, option=[Ljava.lang.String;@49005223})
+[2023/01/16 17:06:02 935][DEBUG][ConvertUtils] Convert string 'T2216700' to class 'java.lang.String'
+[2023/01/16 17:06:02 935][DEBUG][StringConverter] Converting 'String' value 'T2216700' to type 'String'
+[2023/01/16 17:06:02 936][DEBUG][ConvertUtils] Convert string '2021/07/30' to class 'java.lang.String'
+[2023/01/16 17:06:02 936][DEBUG][StringConverter] Converting 'String' value '2021/07/30' to type 'String'
+[2023/01/16 17:06:02 936][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:02 936][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 936][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:02 936][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 937][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:06:02 937][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:06:02 937][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:06:02 937][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, bill_date=null, search_ym=2021/07/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=0}
+[2023/01/16 17:06:02 937][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:02 937][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:06:02 937][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:02 937][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:06:02 938][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:06:02 938][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:06:02 938][DEBUG][Connection] {conn-134102} Connection
+[2023/01/16 17:06:02 938][DEBUG][Connection] {conn-134102} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:02 938][DEBUG][PreparedStatement] {pstm-134103} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:02 938][DEBUG][PreparedStatement] {pstm-134103} Parameters: [0, 0, 0, 0, 2021/07/30]
+[2023/01/16 17:06:02 938][DEBUG][PreparedStatement] {pstm-134103} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:02 940][DEBUG][ResultSet] {rset-134104} ResultSet
+[2023/01/16 17:06:02 940][DEBUG][ResultSet] {rset-134104} Header: [COUNT(*)]
+[2023/01/16 17:06:02 940][DEBUG][ResultSet] {rset-134104} Result: [3]
+[2023/01/16 17:06:02 940][DEBUG][Connection] {conn-134105} Connection
+[2023/01/16 17:06:02 941][DEBUG][Connection] {conn-134105} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:02 941][DEBUG][PreparedStatement] {pstm-134106} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:02 941][DEBUG][PreparedStatement] {pstm-134106} Parameters: [0, 0, 0, 0, 2021/07/30]
+[2023/01/16 17:06:02 941][DEBUG][PreparedStatement] {pstm-134106} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:02 942][DEBUG][ResultSet] {rset-134107} ResultSet
+[2023/01/16 17:06:02 943][DEBUG][ResultSet] {rset-134107} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:06:02 943][DEBUG][ResultSet] {rset-134107} Result: [B221910001, T2219100, 光回線サービスに関連する基幹業務システム開発_西野宮(22/08-22/08), 0, 2022/08/31, 2022/10/07, null, 627000, null, 1, 御請求書（2022年8月_光回線サービス).pdf]
+[2023/01/16 17:06:02 943][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:06:02 943][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:02 943][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:02 964][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:06:02 964][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:06:02 965][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 965][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 965][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:02 965][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:08 593][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListDSP.do
+[2023/01/16 17:06:08 594][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@be4ecfb, r=[Ljava.lang.String;@3997f579, search_ym=[Ljava.lang.String;@6ef28d5, bill_type=[Ljava.lang.String;@651bdb2c, forward_search.y=[Ljava.lang.String;@49b46040, forward_search.x=[Ljava.lang.String;@4f8e6832, option=[Ljava.lang.String;@30d84896})
+[2023/01/16 17:06:08 594][DEBUG][ConvertUtils] Convert string 'T2219100' to class 'java.lang.String'
+[2023/01/16 17:06:08 594][DEBUG][StringConverter] Converting 'String' value 'T2219100' to type 'String'
+[2023/01/16 17:06:08 594][DEBUG][ConvertUtils] Convert string '2021/07/30' to class 'java.lang.String'
+[2023/01/16 17:06:08 594][DEBUG][StringConverter] Converting 'String' value '2021/07/30' to type 'String'
+[2023/01/16 17:06:08 594][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:08 594][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:08 594][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:06:08 595][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:08 595][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@ba1271a, r=[Ljava.lang.String;@61fdf04e, search_ym=[Ljava.lang.String;@5d0edbbb, bill_type=[Ljava.lang.String;@2fe0a474, forward_search.y=[Ljava.lang.String;@2d7bdf65, forward_search.x=[Ljava.lang.String;@230a3504, option=[Ljava.lang.String;@872f1dd})
+[2023/01/16 17:06:08 595][DEBUG][ConvertUtils] Convert string 'T2219100' to class 'java.lang.String'
+[2023/01/16 17:06:08 595][DEBUG][StringConverter] Converting 'String' value 'T2219100' to type 'String'
+[2023/01/16 17:06:08 595][DEBUG][ConvertUtils] Convert string '2021/07/30' to class 'java.lang.String'
+[2023/01/16 17:06:08 595][DEBUG][StringConverter] Converting 'String' value '2021/07/30' to type 'String'
+[2023/01/16 17:06:08 595][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:08 596][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:08 596][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:06:08 596][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:08 596][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:06:08 596][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:06:08 596][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:06:08 597][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, bill_date=null, search_ym=2021/07/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:06:08 597][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:08 597][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:06:08 597][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:08 597][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:06:08 598][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:06:08 598][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:06:08 598][DEBUG][Connection] {conn-134108} Connection
+[2023/01/16 17:06:08 598][DEBUG][Connection] {conn-134108} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:08 598][DEBUG][PreparedStatement] {pstm-134109} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:08 599][DEBUG][PreparedStatement] {pstm-134109} Parameters: [0, 1, 0, 1, 2021/07/30]
+[2023/01/16 17:06:08 599][DEBUG][PreparedStatement] {pstm-134109} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:08 606][DEBUG][ResultSet] {rset-134110} ResultSet
+[2023/01/16 17:06:08 606][DEBUG][ResultSet] {rset-134110} Header: [COUNT(*)]
+[2023/01/16 17:06:08 606][DEBUG][ResultSet] {rset-134110} Result: [645]
+[2023/01/16 17:06:08 607][DEBUG][Connection] {conn-134111} Connection
+[2023/01/16 17:06:08 607][DEBUG][Connection] {conn-134111} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:08 607][DEBUG][PreparedStatement] {pstm-134112} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:08 608][DEBUG][PreparedStatement] {pstm-134112} Parameters: [0, 1, 0, 1, 2021/07/30]
+[2023/01/16 17:06:08 608][DEBUG][PreparedStatement] {pstm-134112} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:08 613][DEBUG][ResultSet] {rset-134113} ResultSet
+[2023/01/16 17:06:08 614][DEBUG][ResultSet] {rset-134113} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:06:08 614][DEBUG][ResultSet] {rset-134113} Result: [B221670002, T2216700, 地銀共同基盤維持2022年2Q(AC816)_小宮・河合(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1694000, null, 1, NTTDフロンティア（AC816）202208.pdf]
+[2023/01/16 17:06:08 614][DEBUG][ResultSet] {rset-134113} Result: [B2216C0003, T2216C00, ＳＩＥＭシステム検証業務2_神宮司(22/06-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 849750, null, 1, 請求書（2022年8月_神宮司）.pdf]
+[2023/01/16 17:06:08 614][DEBUG][ResultSet] {rset-134113} Result: [B2216D0002, T2216D00, ＳＩＥＭシステム検証業務1_那須(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 815100, null, 1, 請求書（2022年8月_那須）.pdf]
+[2023/01/16 17:06:08 614][DEBUG][ResultSet] {rset-134113} Result: [B2216E0002, T2216E00, Airプラットフォーム業務支援(委託業務)_川名・山下(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1919808, null, 1, 業務完了報告書・作業報告書（アルファ_Airプラットフォーム_2022年8月）.pdf]
+[2023/01/16 17:06:08 614][DEBUG][ResultSet] {rset-134113} Result: [B2216F0002, T2216F00, Florida維持保守FY22Q2に関するSES契約_小澤・鷺・亀井・小幡(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 3432000, null, 1, 202208業務完了報告書・作業報告書_Florida維持保守FY22Q2に関するSES契約.pdf]
+[2023/01/16 17:06:08 615][DEBUG][ResultSet] {rset-134113} Result: [B221700002, T2217000, 分散系、STELLA、Bcに関する技術支援2Q_水落チーム(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 6374823, null, 1, 分散系202208.pdf]
+[2023/01/16 17:06:08 615][DEBUG][ResultSet] {rset-134113} Result: [B221710002, T2217100, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 792000, null, 1, 202208人月単価業務完了報告書(STELLA).pdf]
+[2023/01/16 17:06:08 615][DEBUG][ResultSet] {rset-134113} Result: [B221720002, T2217200, SCBC基盤維持2022年2Q(AC817)_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 79200, null, 1, NTTDフロンティア（AC817）202208.pdf]
+[2023/01/16 17:06:08 615][DEBUG][ResultSet] {rset-134113} Result: [B221750002, T2217500, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下・梅澤(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 748000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:06:08 615][DEBUG][ResultSet] {rset-134113} Result: [B221770002, T2217700, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 903760, null, 1, 請求書（2022年8月_山本）.pdf]
+[2023/01/16 17:06:08 616][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:06:08 616][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:08 616][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:08 636][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:06:08 636][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:06:08 637][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:08 637][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:08 637][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:08 638][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:34 823][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListDSP.do
+[2023/01/16 17:06:34 823][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@30486060, r=[Ljava.lang.String;@54301af4, search_ym=[Ljava.lang.String;@27f267de, bill_type=[Ljava.lang.String;@30541fd, forward_search.y=[Ljava.lang.String;@70bd7a9d, forward_search.x=[Ljava.lang.String;@240e29c4, option=[Ljava.lang.String;@1076760c})
+[2023/01/16 17:06:34 823][DEBUG][ConvertUtils] Convert string 'T2216700' to class 'java.lang.String'
+[2023/01/16 17:06:34 823][DEBUG][StringConverter] Converting 'String' value 'T2216700' to type 'String'
+[2023/01/16 17:06:34 824][DEBUG][ConvertUtils] Convert string '2021/06/30' to class 'java.lang.String'
+[2023/01/16 17:06:34 824][DEBUG][StringConverter] Converting 'String' value '2021/06/30' to type 'String'
+[2023/01/16 17:06:34 824][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:34 824][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:34 824][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:06:34 824][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:34 825][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@773266ea, r=[Ljava.lang.String;@54d7a816, search_ym=[Ljava.lang.String;@43af2aad, bill_type=[Ljava.lang.String;@58c8fd98, forward_search.y=[Ljava.lang.String;@3ca9d55d, forward_search.x=[Ljava.lang.String;@55574dc6, option=[Ljava.lang.String;@6f97ef83})
+[2023/01/16 17:06:34 825][DEBUG][ConvertUtils] Convert string 'T2216700' to class 'java.lang.String'
+[2023/01/16 17:06:34 825][DEBUG][StringConverter] Converting 'String' value 'T2216700' to type 'String'
+[2023/01/16 17:06:34 825][DEBUG][ConvertUtils] Convert string '2021/06/30' to class 'java.lang.String'
+[2023/01/16 17:06:34 825][DEBUG][StringConverter] Converting 'String' value '2021/06/30' to type 'String'
+[2023/01/16 17:06:34 825][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:34 825][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:34 826][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:06:34 826][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:34 826][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:06:34 826][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:06:34 826][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:06:34 827][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:06:34 827][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:34 827][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:06:34 827][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:34 827][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:06:34 827][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:06:34 827][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:06:34 827][DEBUG][Connection] {conn-134114} Connection
+[2023/01/16 17:06:34 828][DEBUG][Connection] {conn-134114} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:34 828][DEBUG][PreparedStatement] {pstm-134115} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:34 828][DEBUG][PreparedStatement] {pstm-134115} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:34 828][DEBUG][PreparedStatement] {pstm-134115} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:34 829][DEBUG][ResultSet] {rset-134116} ResultSet
+[2023/01/16 17:06:34 830][DEBUG][ResultSet] {rset-134116} Header: [COUNT(*)]
+[2023/01/16 17:06:34 830][DEBUG][ResultSet] {rset-134116} Result: [689]
+[2023/01/16 17:06:34 830][DEBUG][Connection] {conn-134117} Connection
+[2023/01/16 17:06:34 830][DEBUG][Connection] {conn-134117} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:34 830][DEBUG][PreparedStatement] {pstm-134118} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:34 831][DEBUG][PreparedStatement] {pstm-134118} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:34 831][DEBUG][PreparedStatement] {pstm-134118} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:34 834][DEBUG][ResultSet] {rset-134119} ResultSet
+[2023/01/16 17:06:34 835][DEBUG][ResultSet] {rset-134119} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:06:34 835][DEBUG][ResultSet] {rset-134119} Result: [B221670002, T2216700, 地銀共同基盤維持2022年2Q(AC816)_小宮・河合(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1694000, null, 1, NTTDフロンティア（AC816）202208.pdf]
+[2023/01/16 17:06:34 835][DEBUG][ResultSet] {rset-134119} Result: [B2216C0003, T2216C00, ＳＩＥＭシステム検証業務2_神宮司(22/06-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 849750, null, 1, 請求書（2022年8月_神宮司）.pdf]
+[2023/01/16 17:06:34 835][DEBUG][ResultSet] {rset-134119} Result: [B2216D0002, T2216D00, ＳＩＥＭシステム検証業務1_那須(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 815100, null, 1, 請求書（2022年8月_那須）.pdf]
+[2023/01/16 17:06:34 835][DEBUG][ResultSet] {rset-134119} Result: [B2216E0002, T2216E00, Airプラットフォーム業務支援(委託業務)_川名・山下(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1919808, null, 1, 業務完了報告書・作業報告書（アルファ_Airプラットフォーム_2022年8月）.pdf]
+[2023/01/16 17:06:34 836][DEBUG][ResultSet] {rset-134119} Result: [B2216F0002, T2216F00, Florida維持保守FY22Q2に関するSES契約_小澤・鷺・亀井・小幡(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 3432000, null, 1, 202208業務完了報告書・作業報告書_Florida維持保守FY22Q2に関するSES契約.pdf]
+[2023/01/16 17:06:34 836][DEBUG][ResultSet] {rset-134119} Result: [B221700002, T2217000, 分散系、STELLA、Bcに関する技術支援2Q_水落チーム(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 6374823, null, 1, 分散系202208.pdf]
+[2023/01/16 17:06:34 836][DEBUG][ResultSet] {rset-134119} Result: [B221710002, T2217100, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 792000, null, 1, 202208人月単価業務完了報告書(STELLA).pdf]
+[2023/01/16 17:06:34 836][DEBUG][ResultSet] {rset-134119} Result: [B221720002, T2217200, SCBC基盤維持2022年2Q(AC817)_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 79200, null, 1, NTTDフロンティア（AC817）202208.pdf]
+[2023/01/16 17:06:34 836][DEBUG][ResultSet] {rset-134119} Result: [B221750002, T2217500, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下・梅澤(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 748000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:06:34 836][DEBUG][ResultSet] {rset-134119} Result: [B221770002, T2217700, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 903760, null, 1, 請求書（2022年8月_山本）.pdf]
+[2023/01/16 17:06:34 837][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:06:34 837][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:34 837][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:34 857][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:06:34 857][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:06:34 857][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:34 857][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:34 857][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:34 858][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:38 092][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListDSP.do
+[2023/01/16 17:06:38 093][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@4f84ebd8, r=[Ljava.lang.String;@7934da02, search_ym=[Ljava.lang.String;@6c4f496c, bill_type=[Ljava.lang.String;@1c85f51f, forward_search.y=[Ljava.lang.String;@74b7077c, forward_search.x=[Ljava.lang.String;@2b8c3722, option=[Ljava.lang.String;@3d9e1f16})
+[2023/01/16 17:06:38 093][DEBUG][ConvertUtils] Convert string 'T2216700' to class 'java.lang.String'
+[2023/01/16 17:06:38 094][DEBUG][StringConverter] Converting 'String' value 'T2216700' to type 'String'
+[2023/01/16 17:06:38 094][DEBUG][ConvertUtils] Convert string '2021/06/30' to class 'java.lang.String'
+[2023/01/16 17:06:38 094][DEBUG][StringConverter] Converting 'String' value '2021/06/30' to type 'String'
+[2023/01/16 17:06:38 094][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:38 094][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:38 094][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:06:38 094][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:38 094][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {contract_no=[Ljava.lang.String;@e8038b7, r=[Ljava.lang.String;@424052fc, search_ym=[Ljava.lang.String;@83f48b1, bill_type=[Ljava.lang.String;@4594800f, forward_search.y=[Ljava.lang.String;@4ade5d8a, forward_search.x=[Ljava.lang.String;@a49219f, option=[Ljava.lang.String;@78c18aa7})
+[2023/01/16 17:06:38 095][DEBUG][ConvertUtils] Convert string 'T2216700' to class 'java.lang.String'
+[2023/01/16 17:06:38 095][DEBUG][StringConverter] Converting 'String' value 'T2216700' to type 'String'
+[2023/01/16 17:06:38 095][DEBUG][ConvertUtils] Convert string '2021/06/30' to class 'java.lang.String'
+[2023/01/16 17:06:38 095][DEBUG][StringConverter] Converting 'String' value '2021/06/30' to type 'String'
+[2023/01/16 17:06:38 095][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2023/01/16 17:06:38 095][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:38 095][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2023/01/16 17:06:38 096][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:38 096][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:06:38 096][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:06:38 096][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:06:38 096][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:06:38 096][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:38 096][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:06:38 096][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:38 097][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:06:38 097][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:06:38 097][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:06:38 097][DEBUG][Connection] {conn-134120} Connection
+[2023/01/16 17:06:38 097][DEBUG][Connection] {conn-134120} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:38 097][DEBUG][PreparedStatement] {pstm-134121} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:38 098][DEBUG][PreparedStatement] {pstm-134121} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:38 098][DEBUG][PreparedStatement] {pstm-134121} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:38 099][DEBUG][ResultSet] {rset-134122} ResultSet
+[2023/01/16 17:06:38 100][DEBUG][ResultSet] {rset-134122} Header: [COUNT(*)]
+[2023/01/16 17:06:38 100][DEBUG][ResultSet] {rset-134122} Result: [689]
+[2023/01/16 17:06:38 101][DEBUG][Connection] {conn-134123} Connection
+[2023/01/16 17:06:38 101][DEBUG][Connection] {conn-134123} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:38 101][DEBUG][PreparedStatement] {pstm-134124} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:38 102][DEBUG][PreparedStatement] {pstm-134124} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:38 102][DEBUG][PreparedStatement] {pstm-134124} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:38 106][DEBUG][ResultSet] {rset-134125} ResultSet
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Result: [B221670002, T2216700, 地銀共同基盤維持2022年2Q(AC816)_小宮・河合(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1694000, null, 1, NTTDフロンティア（AC816）202208.pdf]
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Result: [B2216C0003, T2216C00, ＳＩＥＭシステム検証業務2_神宮司(22/06-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 849750, null, 1, 請求書（2022年8月_神宮司）.pdf]
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Result: [B2216D0002, T2216D00, ＳＩＥＭシステム検証業務1_那須(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 815100, null, 1, 請求書（2022年8月_那須）.pdf]
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Result: [B2216E0002, T2216E00, Airプラットフォーム業務支援(委託業務)_川名・山下(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 1919808, null, 1, 業務完了報告書・作業報告書（アルファ_Airプラットフォーム_2022年8月）.pdf]
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Result: [B2216F0002, T2216F00, Florida維持保守FY22Q2に関するSES契約_小澤・鷺・亀井・小幡(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 3432000, null, 1, 202208業務完了報告書・作業報告書_Florida維持保守FY22Q2に関するSES契約.pdf]
+[2023/01/16 17:06:38 107][DEBUG][ResultSet] {rset-134125} Result: [B221700002, T2217000, 分散系、STELLA、Bcに関する技術支援2Q_水落チーム(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 6374823, null, 1, 分散系202208.pdf]
+[2023/01/16 17:06:38 108][DEBUG][ResultSet] {rset-134125} Result: [B221710002, T2217100, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 792000, null, 1, 202208人月単価業務完了報告書(STELLA).pdf]
+[2023/01/16 17:06:38 108][DEBUG][ResultSet] {rset-134125} Result: [B221720002, T2217200, SCBC基盤維持2022年2Q(AC817)_石山(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 79200, null, 1, NTTDフロンティア（AC817）202208.pdf]
+[2023/01/16 17:06:38 108][DEBUG][ResultSet] {rset-134125} Result: [B221750002, T2217500, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下・梅澤(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 748000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:06:38 108][DEBUG][ResultSet] {rset-134125} Result: [B221770002, T2217700, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本(22/07-22/09), 0, 2022/08/31, 2022/09/30, 2022/09/30, 903760, null, 1, 請求書（2022年8月_山本）.pdf]
+[2023/01/16 17:06:38 108][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:06:38 109][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:38 109][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:38 133][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:06:38 133][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:06:38 133][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:38 134][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:38 134][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:38 134][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:47 044][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:06:47 044][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {startIndex=[Ljava.lang.String;@5f2a7df9, row=[Ljava.lang.String;@a99a7f1})
+[2023/01/16 17:06:47 044][DEBUG][ConvertUtils] Convert string '90' to class 'java.lang.String'
+[2023/01/16 17:06:47 044][DEBUG][StringConverter] Converting 'String' value '90' to type 'String'
+[2023/01/16 17:06:47 044][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:06:47 044][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:06:47 045][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:06:47 045][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:06:47 045][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:06:47 045][DEBUG][ApBLogicAction] BLogicParams:{startIndex=90, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:06:47 045][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:47 045][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:06:47 045][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:47 045][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:06:47 045][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:06:47 045][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:06:47 046][DEBUG][Connection] {conn-134126} Connection
+[2023/01/16 17:06:47 046][DEBUG][Connection] {conn-134126} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:47 046][DEBUG][PreparedStatement] {pstm-134127} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:47 046][DEBUG][PreparedStatement] {pstm-134127} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:47 046][DEBUG][PreparedStatement] {pstm-134127} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:47 047][DEBUG][ResultSet] {rset-134128} ResultSet
+[2023/01/16 17:06:47 048][DEBUG][ResultSet] {rset-134128} Header: [COUNT(*)]
+[2023/01/16 17:06:47 048][DEBUG][ResultSet] {rset-134128} Result: [689]
+[2023/01/16 17:06:47 048][DEBUG][Connection] {conn-134129} Connection
+[2023/01/16 17:06:47 048][DEBUG][Connection] {conn-134129} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:47 049][DEBUG][PreparedStatement] {pstm-134130} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:47 049][DEBUG][PreparedStatement] {pstm-134130} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:47 049][DEBUG][PreparedStatement] {pstm-134130} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:47 053][DEBUG][ResultSet] {rset-134131} ResultSet
+[2023/01/16 17:06:47 054][DEBUG][ResultSet] {rset-134131} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:06:47 054][DEBUG][ResultSet] {rset-134131} Result: [B221760001, T2217600, ブロックチェーン技術調査支援2022Q2-1_野村(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 903210, null, 1, 請求書（2022年7月_野村）.pdf]
+[2023/01/16 17:06:47 054][DEBUG][ResultSet] {rset-134131} Result: [B2217D0001, T2217D00, OMC基盤2022年4月以降(AC502)_佐藤(22/04-22/10), 0, 2022/07/31, 2022/08/31, 2022/08/31, 715000, null, 1, 202207NTTDフロンティア（AC502）.pdf]
+[2023/01/16 17:06:47 054][DEBUG][ResultSet] {rset-134131} Result: [B2217E0001, T2217E00, 次世代基盤オープン化方式検討2022年度（AC503）_高佐(22/04-22/10), 0, 2022/07/31, 2022/08/31, 2022/08/31, 862400, null, 1, 202207NTTDフロンティア（AC503）.pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B221810001, T2218100, 地銀維持運用2Qに伴う作業支援に関するSES契約_アルファ様　松村・坂巻(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1361800, null, 1, 業務完了報告書（時間単金）地銀維持運用2Qに伴う作業支援に関するSES契約（202207）.pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B221820001, T2218200, 地銀維持運用2Qに伴う作業支援に関する請負契約1_三浦・今井(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1716000, null, 1, 業務完了報告書（人月）_地銀維持運用2Qに伴う作業支援に関する請負契約1（202207）.pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B221830001, T2218300, FY22伝票レス開発作業支援7月に関する請負契約_高橋・佐藤(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1793000, null, 1, 業務完了報告書（人月）_F22伝票レス開発作業支援に関する請負契約（202207）.pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B221840001, T2218400, SE作業支援(統合チーム)22年7月に関するSES契約_小林(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 704000, null, 1, 業務完了報告書（時間単金）SE作業支援（統合チーム）2年7月に関するSES契約（202207）.pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B221520004, T2215200, 中退共現行システム解析作業_金井塚(22/04-22/09), 0, 2022/07/31, 2022/09/09, 2022/09/27, 748000, null, 1, 御請求書（2022年7月_NSC).pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B2214C0002, T2214C00, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎(22/04-22/09), 0, 2022/06/30, 2022/07/29, 2022/07/28, 836000, null, 1, 業務完了報告書_全オン保守及び農中ビジネス（月額用2022年6月).pdf]
+[2023/01/16 17:06:47 055][DEBUG][ResultSet] {rset-134131} Result: [B221120004, T2211200, NCB仮想基盤増設対応(AC836)_澤田(22/03-22/08), 0, 2022/06/30, 2022/07/29, 2022/07/28, 896880, null, 1, NTTDフロンティア（AC836）202206.pdf]
+[2023/01/16 17:06:47 056][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:06:47 056][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:47 056][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:47 070][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:06:47 070][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:06:47 071][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:47 071][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:47 071][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:47 071][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:57 011][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:06:57 011][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {startIndex=[Ljava.lang.String;@7fd1aeb3, row=[Ljava.lang.String;@12deb7ec})
+[2023/01/16 17:06:57 012][DEBUG][ConvertUtils] Convert string '130' to class 'java.lang.String'
+[2023/01/16 17:06:57 012][DEBUG][StringConverter] Converting 'String' value '130' to type 'String'
+[2023/01/16 17:06:57 012][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:06:57 012][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:06:57 012][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:06:57 012][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:06:57 012][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:06:57 012][DEBUG][ApBLogicAction] BLogicParams:{startIndex=130, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:06:57 012][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:57 013][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:06:57 013][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:57 013][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:06:57 013][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:06:57 013][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:06:57 013][DEBUG][Connection] {conn-134132} Connection
+[2023/01/16 17:06:57 013][DEBUG][Connection] {conn-134132} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:57 013][DEBUG][PreparedStatement] {pstm-134133} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:06:57 013][DEBUG][PreparedStatement] {pstm-134133} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:57 014][DEBUG][PreparedStatement] {pstm-134133} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:57 015][DEBUG][ResultSet] {rset-134134} ResultSet
+[2023/01/16 17:06:57 015][DEBUG][ResultSet] {rset-134134} Header: [COUNT(*)]
+[2023/01/16 17:06:57 015][DEBUG][ResultSet] {rset-134134} Result: [689]
+[2023/01/16 17:06:57 015][DEBUG][Connection] {conn-134135} Connection
+[2023/01/16 17:06:57 016][DEBUG][Connection] {conn-134135} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:57 016][DEBUG][PreparedStatement] {pstm-134136} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:06:57 016][DEBUG][PreparedStatement] {pstm-134136} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:06:57 016][DEBUG][PreparedStatement] {pstm-134136} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:06:57 020][DEBUG][ResultSet] {rset-134137} ResultSet
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B221420003, T2214200, セキュリティコンサルティングに関する業務支援_那須(22/04-22/06), 0, 2022/06/30, 2022/08/10, 2022/08/19, 737000, null, 1, 御請求書（2022月6月_セキュリティコンサルティング).pdf]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B221330003, T2213300, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村・坂巻・小林(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/28, 1072500, null, 1, 作業報告書・時間内訳_地銀維持運用1Qに伴う作業支援に関するSES契約（202206）.pdf]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B221340003, T2213400, 地銀維持運用1Qに伴う作業支援に関する請負契約1_三浦・今井(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/28, 1716000, null, 1, 業務完了報告書_地銀維持運用1Qに伴う作業支援に関する請負契約1（202206）.pdf]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B221350003, T2213500, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/28, 913000, null, 1, 業務完了報告書_地銀維持運用1Qに伴う作業支援に関する請負契約2（202206）.pdf]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B221380003, T2213800, 電通および国内グループ会社の会計システム共通化_周(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/29, 638000, null, 1, 御請求書（2022年6月_インスタンス) .pdf]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B2213A0003, T2213A00, MD1_基幹_開発(202204-06)_別宮(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/29, 880000, null, 1, 請求書_02tis2205557s01_20220701104800.pdf]
+[2023/01/16 17:06:57 022][DEBUG][ResultSet] {rset-134137} Result: [B2213E0003, T2213E00, システム設計構築に関する技術支援IR（派遣）_長谷川(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/28, 862785, null, 1, 請求書（2022年6月_長谷川).pdf]
+[2023/01/16 17:06:57 023][DEBUG][ResultSet] {rset-134137} Result: [B221400003, T2214000, 保険損害系システム開発支援_星野(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/28, 550000, null, 1, 御請求書（2022年6月_保険損害系システム開発).pdf]
+[2023/01/16 17:06:57 023][DEBUG][ResultSet] {rset-134137} Result: [B221410003, T2214100, 東京海上日動殿向けシステム開発支援_中西(22/04-22/06), 0, 2022/06/30, 2022/08/19, 2022/08/19, 825000, null, 1, 御請求書（2022年6月_東京海上日動殿向けシステム開発支援）.pdf]
+[2023/01/16 17:06:57 023][DEBUG][ResultSet] {rset-134137} Result: [B2214A0003, T2214A00, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田(22/04-22/06), 0, 2022/06/30, 2022/07/29, 2022/07/28, 1148125, null, 1, 請求書（2022年6月_ブロックチェーン山田） (1).pdf]
+[2023/01/16 17:06:57 023][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:06:57 023][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:06:57 023][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:06:57 037][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:06:57 037][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:06:57 038][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:57 038][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:06:57 038][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:06:57 038][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:04 763][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:07:04 763][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {startIndex=[Ljava.lang.String;@5eb08dc9, row=[Ljava.lang.String;@43e3dca3})
+[2023/01/16 17:07:04 764][DEBUG][ConvertUtils] Convert string '80' to class 'java.lang.String'
+[2023/01/16 17:07:04 764][DEBUG][StringConverter] Converting 'String' value '80' to type 'String'
+[2023/01/16 17:07:04 764][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:07:04 764][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:07:04 764][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:07:04 764][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:07:04 764][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:07:04 764][DEBUG][ApBLogicAction] BLogicParams:{startIndex=80, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:07:04 764][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:04 765][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:07:04 765][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:07:04 765][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:07:04 765][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:07:04 765][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:07:04 765][DEBUG][Connection] {conn-134138} Connection
+[2023/01/16 17:07:04 765][DEBUG][Connection] {conn-134138} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:07:04 765][DEBUG][PreparedStatement] {pstm-134139} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:07:04 765][DEBUG][PreparedStatement] {pstm-134139} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:07:04 766][DEBUG][PreparedStatement] {pstm-134139} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:07:04 767][DEBUG][ResultSet] {rset-134140} ResultSet
+[2023/01/16 17:07:04 767][DEBUG][ResultSet] {rset-134140} Header: [COUNT(*)]
+[2023/01/16 17:07:04 767][DEBUG][ResultSet] {rset-134140} Result: [689]
+[2023/01/16 17:07:04 767][DEBUG][Connection] {conn-134141} Connection
+[2023/01/16 17:07:04 768][DEBUG][Connection] {conn-134141} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:07:04 768][DEBUG][PreparedStatement] {pstm-134142} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:07:04 768][DEBUG][PreparedStatement] {pstm-134142} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:07:04 768][DEBUG][PreparedStatement] {pstm-134142} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:07:04 772][DEBUG][ResultSet] {rset-134143} ResultSet
+[2023/01/16 17:07:04 773][DEBUG][ResultSet] {rset-134143} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:07:04 773][DEBUG][ResultSet] {rset-134143} Result: [B221850001, T2218500, JICA有償資金協力システム米ドル建て借款の製造工程対応_川上・清水・吉田・野村・北山(22/07-22/10), 0, 2022/07/31, 2022/08/31, 2022/08/31, 3520000, null, 1, 【分割払用】業務完了報告書_JICA・ドル借款対応_202207.pdf]
+[2023/01/16 17:07:04 773][DEBUG][ResultSet] {rset-134143} Result: [B221860001, T2218600, ドコモ向けCiRCUSインフラ構築2022年2Q 中ノ瀬 前田(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1608437, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B221870001, T2218700, ブロックチェーン技術評価支援2022Q2-4_ACMC_秋元(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 162800, null, 1, 請求書（2022年7月_秋元）.pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B221880001, T2218800, 開発クラウド各種機能の設計/製造/テストに関する技術支援_木戸(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 935000, null, 1, キューブ_seikyu_20220805160940.pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B221890001, T2218900, 保険損害系システム開発支援_星野(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 550000, null, 1, 御請求書（2022年7月_保険損害系システム開発).pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B2218A0001, T2218A00, みずほ情報系システムの開発_鈴木(22/07-22/08), 0, 2022/07/31, 2022/08/31, 2022/08/31, 603993, null, 1, 御請求書（2022年7月_みずほ情報系システムの開発).pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B2218B0001, T2218B00, 東京海上日動殿向けシステム開発支援_中西(22/07-22/09), 0, 2022/07/31, 2022/09/20, 2022/09/27, 825000, null, 1, 御請求書（2022年7月_東京海上日動殿向けシステム開発支援）.pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B2218C0001, T2218C00, データ推進室DPM1部_Crois体制移行_別宮(22/07-22/09), 0, 2022/07/31, 2022/09/15, 2022/09/27, 880000, null, 1, 御請求書（2022年7月_アルファ_Lindenbase).pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B2216A0003, T2216A00, 年金システム改修_半田(22/05-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 660000, null, 1, 御請求書（2022年7月_年金システム改修）.pdf]
+[2023/01/16 17:07:04 774][DEBUG][ResultSet] {rset-134143} Result: [B2216B0002, T2216B00, 年金制度改正対応_信野(22/06-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 638000, null, 1, 御請求書（2022年7月_年金制度改正対応）.pdf]
+[2023/01/16 17:07:04 775][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:07:04 775][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:07:04 775][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:04 797][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:07:04 798][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:07:04 798][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:07:04 798][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:07:04 798][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:04 798][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:12 796][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:07:12 798][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {startIndex=[Ljava.lang.String;@732e239c, row=[Ljava.lang.String;@fd268})
+[2023/01/16 17:07:12 798][DEBUG][ConvertUtils] Convert string '70' to class 'java.lang.String'
+[2023/01/16 17:07:12 798][DEBUG][StringConverter] Converting 'String' value '70' to type 'String'
+[2023/01/16 17:07:12 798][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:07:12 798][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:07:12 798][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:07:12 798][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:07:12 799][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:07:12 799][DEBUG][ApBLogicAction] BLogicParams:{startIndex=70, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:07:12 799][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:12 799][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:07:12 799][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:07:12 799][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:07:12 799][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:07:12 799][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:07:12 799][DEBUG][Connection] {conn-134144} Connection
+[2023/01/16 17:07:12 799][DEBUG][Connection] {conn-134144} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:07:12 800][DEBUG][PreparedStatement] {pstm-134145} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:07:12 800][DEBUG][PreparedStatement] {pstm-134145} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:07:12 800][DEBUG][PreparedStatement] {pstm-134145} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:07:12 801][DEBUG][ResultSet] {rset-134146} ResultSet
+[2023/01/16 17:07:12 801][DEBUG][ResultSet] {rset-134146} Header: [COUNT(*)]
+[2023/01/16 17:07:12 801][DEBUG][ResultSet] {rset-134146} Result: [689]
+[2023/01/16 17:07:12 802][DEBUG][Connection] {conn-134147} Connection
+[2023/01/16 17:07:12 802][DEBUG][Connection] {conn-134147} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:07:12 802][DEBUG][PreparedStatement] {pstm-134148} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:07:12 802][DEBUG][PreparedStatement] {pstm-134148} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:07:12 802][DEBUG][PreparedStatement] {pstm-134148} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:07:12 806][DEBUG][ResultSet] {rset-134149} ResultSet
+[2023/01/16 17:07:12 807][DEBUG][ResultSet] {rset-134149} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:07:12 807][DEBUG][ResultSet] {rset-134149} Result: [B221740001, T2217400, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井・増田(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 2849000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B221750001, T2217500, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下・梅澤(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 748000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B221770001, T2217700, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 866580, null, 1, 請求書（2022年7月_山本）.pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B221780001, T2217800, ブロックチェーン技術評価支援2022Q2-3_ACMC_山田(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1072500, null, 1, 請求書（2022年7月_山田）.pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B221790001, T2217900, 営業支援の派遣スタッフの新規契約(派遣)_大野(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 525817, null, 1, 御請求書（2022年7月_アルファ_大野）.pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B2217A0001, T2217A00, 電通および国内グループ会社の会計システム共通化_周(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/30, 638000, null, 1, 御請求書（2022年7月_アルファ_インスタンス).pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B2217B0001, T2217B00, Air飲食_クライアント向け機能開発・開発支援業務_高橋(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1045000, null, 1, 請求書（2022年7月_アルファ_リクルート).pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B2217C0001, T2217C00, CXM開発_業務機能構築に関わるシステム開発請負_田中・樋口・岡部(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 2036365, null, 1, CXM業務完了報告書・作業報告書（人月単価用）.pdf]
+[2023/01/16 17:07:12 808][DEBUG][ResultSet] {rset-134149} Result: [B2217F0001, T2217F00, 法人システムに関するSES契約_伊東(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1026740, null, 1, 業務完了報告書・請求書（法人システムRVD_2022年7月）.pdf]
+[2023/01/16 17:07:12 809][DEBUG][ResultSet] {rset-134149} Result: [B221800001, T2218000, R・ONEシステム（営業店業務）の保守・維持に関する請負契約_小野寺(22/06-23/01), 0, 2022/07/31, 2022/08/31, 2022/08/31, 792000, null, 1, 業務完了報告書（人月）_R・ONEシステム（営業店業務）の保守・維持に関する請負契約（202207）.pdf]
+[2023/01/16 17:07:12 809][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:07:12 809][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:07:12 809][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:12 823][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:07:12 823][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:07:12 823][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:07:12 823][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:07:12 824][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:12 824][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:17 491][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2023/01/16 17:07:17 492][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {startIndex=[Ljava.lang.String;@3dcf7e08, row=[Ljava.lang.String;@438a949d})
+[2023/01/16 17:07:17 492][DEBUG][ConvertUtils] Convert string '60' to class 'java.lang.String'
+[2023/01/16 17:07:17 492][DEBUG][StringConverter] Converting 'String' value '60' to type 'String'
+[2023/01/16 17:07:17 492][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2023/01/16 17:07:17 492][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2023/01/16 17:07:17 493][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2023/01/16 17:07:17 493][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2023/01/16 17:07:17 493][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:07:17 493][DEBUG][ApBLogicAction] BLogicParams:{startIndex=60, bill_date=null, search_ym=2021/06/30, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, option=1}
+[2023/01/16 17:07:17 493][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:17 493][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:07:17 493][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:07:17 493][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2023/01/16 17:07:17 493][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2023/01/16 17:07:17 493][DEBUG][ApDetailListBLogic] listName=dispList
+[2023/01/16 17:07:17 494][DEBUG][Connection] {conn-134150} Connection
+[2023/01/16 17:07:17 494][DEBUG][Connection] {conn-134150} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:07:17 494][DEBUG][PreparedStatement] {pstm-134151} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2023/01/16 17:07:17 494][DEBUG][PreparedStatement] {pstm-134151} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:07:17 494][DEBUG][PreparedStatement] {pstm-134151} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:07:17 495][DEBUG][ResultSet] {rset-134152} ResultSet
+[2023/01/16 17:07:17 496][DEBUG][ResultSet] {rset-134152} Header: [COUNT(*)]
+[2023/01/16 17:07:17 496][DEBUG][ResultSet] {rset-134152} Result: [689]
+[2023/01/16 17:07:17 496][DEBUG][Connection] {conn-134153} Connection
+[2023/01/16 17:07:17 496][DEBUG][Connection] {conn-134153} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:07:17 496][DEBUG][PreparedStatement] {pstm-134154} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2023/01/16 17:07:17 497][DEBUG][PreparedStatement] {pstm-134154} Parameters: [0, 1, 0, 1, 2021/06/30]
+[2023/01/16 17:07:17 497][DEBUG][PreparedStatement] {pstm-134154} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String]
+[2023/01/16 17:07:17 500][DEBUG][ResultSet] {rset-134155} ResultSet
+[2023/01/16 17:07:17 501][DEBUG][ResultSet] {rset-134155} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B221660001, T2216600, 地銀クラウド維持2022年2Q（AC815）_石山(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 198000, null, 1, 202207NTTDフロンティア（AC815）.pdf]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B221670001, T2216700, 地銀共同基盤維持2022年2Q(AC816)_小宮・河合(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1713900, null, 1, 202207NTTDフロンティア（AC816）.pdf]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B2216C0002, T2216C00, ＳＩＥＭシステム検証業務2_神宮司(22/06-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 836000, null, 1, 請求書（2022年7月_SIEMシステム検証業務2）.pdf]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B2216D0001, T2216D00, ＳＩＥＭシステム検証業務1_那須(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 860860, null, 1, 請求書（2022年7月_SIEMシステム検証業務1）.pdf]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B2216E0001, T2216E00, Airプラットフォーム業務支援(委託業務)_川名・山下(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 1919808, null, 1, 業務完了報告書・作業報告書（アルファ_Airプラットフォーム_2022年7月）.pdf]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B2216F0001, T2216F00, Florida維持保守FY22Q2に関するSES契約_小澤・鷺・亀井・小幡(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 3432000, null, 1, 作業報告書202207（時間単価用）_Florida維持保守FY22ℚ1に関するSES契約.pdf]
+[2023/01/16 17:07:17 502][DEBUG][ResultSet] {rset-134155} Result: [B221700001, T2217000, 分散系、STELLA、Bcに関する技術支援2Q_水落チーム(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 6199087, null, 1, 202207分散系.pdf]
+[2023/01/16 17:07:17 503][DEBUG][ResultSet] {rset-134155} Result: [B221710001, T2217100, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 792000, null, 1, 【再提出】202207人月単価業務完了報告書(STELLA).pdf]
+[2023/01/16 17:07:17 503][DEBUG][ResultSet] {rset-134155} Result: [B221720001, T2217200, SCBC基盤維持2022年2Q(AC817)_石山(22/07-22/09), 0, 2022/07/31, 2022/08/31, 2022/08/31, 79200, null, 1, 202207NTTDフロンティア（AC817）.pdf]
+[2023/01/16 17:07:17 503][DEBUG][ResultSet] {rset-134155} Result: [B221730001, T2217300, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野(22/07-22/07), 0, 2022/07/31, 2022/08/31, 2022/08/31, 2112000, null, 1, DTS_notice_report.pdf]
+[2023/01/16 17:07:17 503][DEBUG][ApDetailListBLogic] 正常終了
+[2023/01/16 17:07:17 503][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2023/01/16 17:07:17 503][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:17 516][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2023/01/16 17:07:17 516][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:07:17 516][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:07:17 516][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2023/01/16 17:07:17 517][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:17 517][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2023/01/16 17:07:21 554][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_linkBLC.do
+[2023/01/16 17:07:21 555][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {r=[Ljava.lang.String;@48887838, selectLine=[Ljava.lang.String;@6eb55677})
+[2023/01/16 17:07:21 555][DEBUG][ConvertUtils] Convert string '6' to class 'java.lang.String'
+[2023/01/16 17:07:21 555][DEBUG][StringConverter] Converting 'String' value '6' to type 'String'
+[2023/01/16 17:07:21 556][WARN][ValidatorResources] Form '/ac_billList_linkBLC' not found for locale 'ja'
+[2023/01/16 17:07:21 556][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_linkBLC] ***
+[2023/01/16 17:07:21 556][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2023/01/16 17:07:21 556][DEBUG][ApBLogicAction] BLogicParams:{startIndex=60, selectLine=6, row=10, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2fadab4a, dispList=[jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@45a6ed34, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@787b37c2, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@73b9c94d, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@377b3fa3, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@4546bb35, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@64224178, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@59ec1f10, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@3784b5a9, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@47eb2f7f, jp.co.alphacmc.alphaact.db.web.bill.AcBillListBean@31b48f7b]}
+[2023/01/16 17:07:21 556][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:21 556][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2023/01/16 17:07:21 556][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphaact.blogic.bill.AcBillListLinkBLogic]. ***
+[2023/01/16 17:07:21 556][DEBUG][AcBillListLinkBLogic] 行番号は6
+[2023/01/16 17:07:21 556][DEBUG][AcBillListLinkBLogic] 請求番号bill_noB221700001
+[2023/01/16 17:07:21 557][DEBUG][AcBillListLinkBLogic] 略称：分散系、STELLA、Bcに関する技術支援2Q_水落チーム(22/07-22/09)
+[2023/01/16 17:07:21 557][DEBUG][AcBillListLinkBLogic] fileFlag**********1
+[2023/01/16 17:07:21 557][DEBUG][AcBillListLinkBLogic] upfile-------------：202207分散系.pdf
+[2023/01/16 17:07:21 557][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphaact.blogic.bill.AcBillListLinkBLogic]. ***
+[2023/01/16 17:07:21 557][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2023/01/16 17:07:21 584][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_linkSCR.do
+[2023/01/16 17:07:21 584][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {})
+[2023/01/16 17:07:21 744][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/viewer.html
+[2023/01/16 17:07:21 889][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/locale/locale.properties
+[2023/01/16 17:07:21 926][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/locale/ja/viewer.properties
+[2023/01/16 17:07:22 082][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billDownloadBLC.do
+[2023/01/16 17:07:22 083][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@36322fea, {billNo=[Ljava.lang.String;@6b1b5743})
+[2023/01/16 17:07:22 083][DEBUG][ConvertUtils] Convert string 'B221700001' to class 'java.lang.String'
+[2023/01/16 17:07:22 083][DEBUG][StringConverter] Converting 'String' value 'B221700001' to type 'String'
+[2023/01/16 17:07:22 083][WARN][ValidatorResources] Form '/ac_billDownloadBLC' not found for locale 'ja'
+[2023/01/16 17:07:22 084][DEBUG][AcBillPdfDownloadBLogic] billNo -- upfile:B221700001202207分散系.pdf
+[2023/01/16 17:07:22 084][DEBUG][AcBillPdfDownloadBLogic] downloadFileName:/var/www/pdf/nyukin/B221700001.pdf
+[2023/01/16 17:07:22 089][WARN][ActionMapping] Unable to find 'null' forward.
+[2023/01/16 17:07:28 384][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/texture.png
+[2023/01/16 17:07:28 384][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-viewThumbnail.png
+[2023/01/16 17:07:28 384][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-viewOutline.png
+[2023/01/16 17:07:28 385][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-viewAttachments.png
+[2023/01/16 17:07:28 386][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-sidebarToggle.png
+[2023/01/16 17:07:28 386][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-search.png
+[2023/01/16 17:07:28 386][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-pageUp.png
+[2023/01/16 17:07:28 386][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-pageDown.png
+[2023/01/16 17:07:28 387][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-presentationMode.png
+[2023/01/16 17:07:28 387][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-openFile.png
+[2023/01/16 17:07:28 388][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-print.png
+[2023/01/16 17:07:28 388][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-download.png
+[2023/01/16 17:07:28 388][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-bookmark.png
+[2023/01/16 17:07:28 389][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-secondaryToolbarToggle.png
+[2023/01/16 17:07:28 389][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-zoomOut.png
+[2023/01/16 17:07:28 389][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-zoomIn.png
+[2023/01/16 17:07:28 390][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/toolbarButton-menuArrows.png
+[2023/01/16 17:07:28 390][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/shadow.png
+[2023/01/16 17:07:28 406][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/pdfjs/web/images/loading-small.png

@@ -1,0 +1,60 @@
+[2022/12/14 11:17:43 832][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/12/14 11:17:43 834][INFO][ApAuthenticationController] user=mogik has role=alphaAccount
+[2022/12/14 11:17:43 834][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/12/14 11:17:43 834][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/14 11:17:43 834][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@7b0b7fd5}
+[2022/12/14 11:17:43 835][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/14 11:17:43 835][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/14 11:17:43 835][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/14 11:17:43 835][DEBUG][AcStartBLogic] ユーザ:mogik
+[2022/12/14 11:17:43 835][DEBUG][AcStartBLogic] ロール:3
+[2022/12/14 11:17:43 835][DEBUG][Connection] {conn-132045} Connection
+[2022/12/14 11:17:43 835][DEBUG][Connection] {conn-132045} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/14 11:17:43 835][DEBUG][PreparedStatement] {pstm-132046} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/14 11:17:43 836][DEBUG][PreparedStatement] {pstm-132046} Parameters: [mogik]
+[2022/12/14 11:17:43 836][DEBUG][PreparedStatement] {pstm-132046} Types: [java.lang.String]
+[2022/12/14 11:17:43 838][DEBUG][ResultSet] {rset-132047} ResultSet
+[2022/12/14 11:17:43 838][DEBUG][ResultSet] {rset-132047} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/12/14 11:17:43 838][DEBUG][ResultSet] {rset-132047} Result: [74, mogik, 粒良 聖子, 2, 2022-12-12 00:15:51.0]
+[2022/12/14 11:17:43 839][DEBUG][AcStartBLogic] SCODE:74
+[2022/12/14 11:17:43 839][DEBUG][AcStartBLogic] ユーザID:mogik
+[2022/12/14 11:17:43 839][DEBUG][AcStartBLogic] ユーザName:粒良 聖子
+[2022/12/14 11:17:43 839][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/12/14 11:17:43 839][DEBUG][Connection] {conn-132048} Connection
+[2022/12/14 11:17:43 839][DEBUG][Connection] {conn-132048} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/14 11:17:43 839][DEBUG][PreparedStatement] {pstm-132049} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/14 11:17:43 840][DEBUG][PreparedStatement] {pstm-132049} Parameters: [mogik]
+[2022/12/14 11:17:43 840][DEBUG][PreparedStatement] {pstm-132049} Types: [java.lang.String]
+[2022/12/14 11:17:43 847][INFO][AcStartBLogic] ユーザ：mogik ログイン
+[2022/12/14 11:17:43 847][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/14 11:17:43 847][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/14 11:17:45 237][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/
+[2022/12/14 11:17:45 250][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/12/14 11:17:45 251][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/12/14 11:17:45 251][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/14 11:17:45 251][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@7b0b7fd5}
+[2022/12/14 11:17:45 251][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/14 11:17:45 251][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/14 11:17:45 252][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/14 11:17:45 252][DEBUG][AcStartBLogic] ユーザ:mogik
+[2022/12/14 11:17:45 252][DEBUG][AcStartBLogic] ロール:3
+[2022/12/14 11:17:45 252][DEBUG][Connection] {conn-132050} Connection
+[2022/12/14 11:17:45 252][DEBUG][Connection] {conn-132050} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/14 11:17:45 252][DEBUG][PreparedStatement] {pstm-132051} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/14 11:17:45 252][DEBUG][PreparedStatement] {pstm-132051} Parameters: [mogik]
+[2022/12/14 11:17:45 253][DEBUG][PreparedStatement] {pstm-132051} Types: [java.lang.String]
+[2022/12/14 11:17:45 253][DEBUG][ResultSet] {rset-132052} ResultSet
+[2022/12/14 11:17:45 254][DEBUG][ResultSet] {rset-132052} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/12/14 11:17:45 254][DEBUG][ResultSet] {rset-132052} Result: [74, mogik, 粒良 聖子, 2, 2022-12-14 02:17:43.0]
+[2022/12/14 11:17:45 254][DEBUG][AcStartBLogic] SCODE:74
+[2022/12/14 11:17:45 254][DEBUG][AcStartBLogic] ユーザID:mogik
+[2022/12/14 11:17:45 254][DEBUG][AcStartBLogic] ユーザName:粒良 聖子
+[2022/12/14 11:17:45 254][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/12/14 11:17:45 255][DEBUG][Connection] {conn-132053} Connection
+[2022/12/14 11:17:45 255][DEBUG][Connection] {conn-132053} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/14 11:17:45 255][DEBUG][PreparedStatement] {pstm-132054} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/14 11:17:45 255][DEBUG][PreparedStatement] {pstm-132054} Parameters: [mogik]
+[2022/12/14 11:17:45 255][DEBUG][PreparedStatement] {pstm-132054} Types: [java.lang.String]
+[2022/12/14 11:17:45 256][INFO][AcStartBLogic] ユーザ：mogik ログイン
+[2022/12/14 11:17:45 257][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/14 11:17:45 257][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***

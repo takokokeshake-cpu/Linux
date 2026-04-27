@@ -1,0 +1,60 @@
+[2022/10/14 15:29:48 250][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/10/14 15:29:48 293][INFO][ApAuthenticationController] user=susumagok has role=alphaUser
+[2022/10/14 15:29:48 294][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/10/14 15:29:48 300][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/10/14 15:29:48 301][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@27710425}
+[2022/10/14 15:29:48 302][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/10/14 15:29:48 303][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/10/14 15:29:48 304][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/10/14 15:29:48 305][DEBUG][AcStartBLogic] ユーザ:susumagok
+[2022/10/14 15:29:48 308][DEBUG][AcStartBLogic] ロール:1
+[2022/10/14 15:29:48 309][DEBUG][Connection] {conn-131766} Connection
+[2022/10/14 15:29:48 325][DEBUG][Connection] {conn-131766} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/10/14 15:29:48 329][DEBUG][PreparedStatement] {pstm-131767} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/10/14 15:29:48 331][DEBUG][PreparedStatement] {pstm-131767} Parameters: [susumagok]
+[2022/10/14 15:29:48 332][DEBUG][PreparedStatement] {pstm-131767} Types: [java.lang.String]
+[2022/10/14 15:29:48 333][DEBUG][ResultSet] {rset-131768} ResultSet
+[2022/10/14 15:29:48 335][DEBUG][ResultSet] {rset-131768} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/10/14 15:29:48 338][DEBUG][ResultSet] {rset-131768} Result: [117, susumagok, 煤孫 和美, 1, 2022-10-13 23:57:15.0]
+[2022/10/14 15:29:48 339][DEBUG][AcStartBLogic] SCODE:117
+[2022/10/14 15:29:48 340][DEBUG][AcStartBLogic] ユーザID:susumagok
+[2022/10/14 15:29:48 341][DEBUG][AcStartBLogic] ユーザName:煤孫 和美
+[2022/10/14 15:29:48 342][DEBUG][AcStartBLogic] ユーザAuth:1
+[2022/10/14 15:29:48 343][DEBUG][Connection] {conn-131769} Connection
+[2022/10/14 15:29:48 350][DEBUG][Connection] {conn-131769} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/10/14 15:29:48 352][DEBUG][PreparedStatement] {pstm-131770} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/10/14 15:29:48 353][DEBUG][PreparedStatement] {pstm-131770} Parameters: [susumagok]
+[2022/10/14 15:29:48 354][DEBUG][PreparedStatement] {pstm-131770} Types: [java.lang.String]
+[2022/10/14 15:29:48 357][INFO][AcStartBLogic] ユーザ：susumagok ログイン
+[2022/10/14 15:29:48 358][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/10/14 15:29:48 359][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/10/14 15:29:50 401][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/
+[2022/10/14 15:29:50 412][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/10/14 15:29:50 414][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/10/14 15:29:50 415][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/10/14 15:29:50 417][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@27710425}
+[2022/10/14 15:29:50 418][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/10/14 15:29:50 419][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/10/14 15:29:50 420][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/10/14 15:29:50 421][DEBUG][AcStartBLogic] ユーザ:susumagok
+[2022/10/14 15:29:50 422][DEBUG][AcStartBLogic] ロール:1
+[2022/10/14 15:29:50 423][DEBUG][Connection] {conn-131771} Connection
+[2022/10/14 15:29:50 424][DEBUG][Connection] {conn-131771} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/10/14 15:29:50 425][DEBUG][PreparedStatement] {pstm-131772} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/10/14 15:29:50 426][DEBUG][PreparedStatement] {pstm-131772} Parameters: [susumagok]
+[2022/10/14 15:29:50 427][DEBUG][PreparedStatement] {pstm-131772} Types: [java.lang.String]
+[2022/10/14 15:29:50 429][DEBUG][ResultSet] {rset-131773} ResultSet
+[2022/10/14 15:29:50 430][DEBUG][ResultSet] {rset-131773} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/10/14 15:29:50 431][DEBUG][ResultSet] {rset-131773} Result: [117, susumagok, 煤孫 和美, 1, 2022-10-14 06:29:48.0]
+[2022/10/14 15:29:50 433][DEBUG][AcStartBLogic] SCODE:117
+[2022/10/14 15:29:50 434][DEBUG][AcStartBLogic] ユーザID:susumagok
+[2022/10/14 15:29:50 435][DEBUG][AcStartBLogic] ユーザName:煤孫 和美
+[2022/10/14 15:29:50 436][DEBUG][AcStartBLogic] ユーザAuth:1
+[2022/10/14 15:29:50 437][DEBUG][Connection] {conn-131774} Connection
+[2022/10/14 15:29:50 438][DEBUG][Connection] {conn-131774} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/10/14 15:29:50 440][DEBUG][PreparedStatement] {pstm-131775} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/10/14 15:29:50 441][DEBUG][PreparedStatement] {pstm-131775} Parameters: [susumagok]
+[2022/10/14 15:29:50 442][DEBUG][PreparedStatement] {pstm-131775} Types: [java.lang.String]
+[2022/10/14 15:29:50 444][INFO][AcStartBLogic] ユーザ：susumagok ログイン
+[2022/10/14 15:29:50 445][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/10/14 15:29:50 446][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***

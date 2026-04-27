@@ -1,0 +1,903 @@
+[2022/07/21 09:49:57 099][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/07/21 09:49:57 104][INFO][ApAuthenticationController] user=iizukak has role=alphaAccount
+[2022/07/21 09:49:57 104][INFO][ApAuthenticationController] user=iizukak has role=alphaUser
+[2022/07/21 09:49:57 105][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/07/21 09:49:57 105][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:49:57 106][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e}
+[2022/07/21 09:49:57 106][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:49:57 106][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:49:57 106][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/07/21 09:49:57 106][DEBUG][AcStartBLogic] ユーザ:iizukak
+[2022/07/21 09:49:57 107][DEBUG][AcStartBLogic] ロール:3
+[2022/07/21 09:49:57 107][DEBUG][Connection] {conn-112232} Connection
+[2022/07/21 09:49:57 108][DEBUG][Connection] {conn-112232} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/07/21 09:49:57 109][DEBUG][PreparedStatement] {pstm-112233} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/07/21 09:49:57 109][DEBUG][PreparedStatement] {pstm-112233} Parameters: [iizukak]
+[2022/07/21 09:49:57 109][DEBUG][PreparedStatement] {pstm-112233} Types: [java.lang.String]
+[2022/07/21 09:49:57 110][DEBUG][ResultSet] {rset-112234} ResultSet
+[2022/07/21 09:49:57 110][DEBUG][ResultSet] {rset-112234} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/07/21 09:49:57 111][DEBUG][ResultSet] {rset-112234} Result: [111, iizukak, 飯塚 恵子, 2, 2022-07-20 04:08:19.0]
+[2022/07/21 09:49:57 111][DEBUG][AcStartBLogic] SCODE:111
+[2022/07/21 09:49:57 111][DEBUG][AcStartBLogic] ユーザID:iizukak
+[2022/07/21 09:49:57 111][DEBUG][AcStartBLogic] ユーザName:飯塚 恵子
+[2022/07/21 09:49:57 112][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/07/21 09:49:57 112][DEBUG][Connection] {conn-112235} Connection
+[2022/07/21 09:49:57 112][DEBUG][Connection] {conn-112235} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/07/21 09:49:57 112][DEBUG][PreparedStatement] {pstm-112236} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/07/21 09:49:57 113][DEBUG][PreparedStatement] {pstm-112236} Parameters: [iizukak]
+[2022/07/21 09:49:57 113][DEBUG][PreparedStatement] {pstm-112236} Types: [java.lang.String]
+[2022/07/21 09:49:57 114][INFO][AcStartBLogic] ユーザ：iizukak ログイン
+[2022/07/21 09:49:57 115][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/07/21 09:49:57 115][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:01 871][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contList_schBLC.do
+[2022/07/21 09:50:01 872][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@152655f8, startIndex=[Ljava.lang.String;@4692802f, search_ym=[Ljava.lang.String;@3891d5c9, cont_type=[Ljava.lang.String;@19eb0020, option=[Ljava.lang.String;@3ec51f70})
+[2022/07/21 09:50:01 873][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:01 873][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:01 874][DEBUG][ConvertUtils] Convert string '2022/07/20' to class 'java.lang.String'
+[2022/07/21 09:50:01 874][DEBUG][StringConverter] Converting 'String' value '2022/07/20' to type 'String'
+[2022/07/21 09:50:01 874][DEBUG][ConvertUtils] Convert string '1' to class 'java.lang.String'
+[2022/07/21 09:50:01 874][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2022/07/21 09:50:01 875][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:01 875][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:01 875][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:50:01 875][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:50:01 876][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:50:01 876][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, cont_from=null, search_ym=2022/07/20, row=10, cont_type=1, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:50:01 876][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:01 876][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:50:01 876][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:50:01 876][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:50:01 877][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:50:01 877][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:50:01 877][DEBUG][Connection] {conn-112237} Connection
+[2022/07/21 09:50:01 877][DEBUG][Connection] {conn-112237} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:50:01 878][DEBUG][PreparedStatement] {pstm-112238} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:50:01 878][DEBUG][PreparedStatement] {pstm-112238} Parameters: [1, 2022/07/20, 2022/07/20]
+[2022/07/21 09:50:01 878][DEBUG][PreparedStatement] {pstm-112238} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:50:01 887][DEBUG][ResultSet] {rset-112239} ResultSet
+[2022/07/21 09:50:01 887][DEBUG][ResultSet] {rset-112239} Header: [COUNT(*)]
+[2022/07/21 09:50:01 887][DEBUG][ResultSet] {rset-112239} Result: [48]
+[2022/07/21 09:50:01 888][DEBUG][Connection] {conn-112240} Connection
+[2022/07/21 09:50:01 889][DEBUG][Connection] {conn-112240} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:50:01 889][DEBUG][PreparedStatement] {pstm-112241} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:50:01 889][DEBUG][PreparedStatement] {pstm-112241} Parameters: [1, 2022/07/20, 2022/07/20]
+[2022/07/21 09:50:01 889][DEBUG][PreparedStatement] {pstm-112241} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:50:01 897][DEBUG][ResultSet] {rset-112242} ResultSet
+[2022/07/21 09:50:01 897][DEBUG][ResultSet] {rset-112242} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:50:01 898][DEBUG][ResultSet] {rset-112242} Result: [T2218C00, データ推進室DPM1部_Crois体制移行_別宮, データ推進室DPM1部_Crois体制移行_別宮, 1, C1060, C1060 株式会社Lindenbase, 2022/07/01, 2022/09/30, 注文番号：2207C013Lx02101
+契約金額：別宮800,000/月
+超過控除：（140-180）（5,700-4,400） , P15000001, 営業専任案件, P15000001 営業専任案件, T2218C0020220714112801.pdf, 1]
+[2022/07/21 09:50:01 898][DEBUG][ResultSet] {rset-112242} Result: [T2218B00, 東京海上日動殿向けシステム開発支援_中西, 東京海上日動殿向けシステム開発支援_中西, 1, C1058, C1058 株式会社イメージ, 2022/07/01, 2022/09/30, 注文番号：I-AC-21003
+基本月額：中西/750,000 円
+基準時間：固定, P15000001, 営業専任案件, P15000001 営業専任案件, T2218B0020220706170748.pdf, 1]
+[2022/07/21 09:50:01 898][DEBUG][ResultSet] {rset-112242} Result: [T2218A00, みずほ情報系システムの開発_鈴木, みずほ情報系システムの開発_鈴木, 1, C2048, C2048 (株)ジャスティス, 2022/07/01, 2022/08/31, 注文NO：JU2022-078
+契約金額：鈴木：550,000円
+超過控除：(150-200)(3,660-2,750), P15000001, 営業専任案件, P15000001 営業専任案件, T2218A0020220706170654.pdf, 1]
+[2022/07/21 09:50:01 898][DEBUG][ResultSet] {rset-112242} Result: [T2218900, 保険損害系システム開発支援_星野, 保険損害系システム開発支援_星野, 1, C2048, C2048 (株)ジャスティス, 2022/07/01, 2022/09/30, 注文NO：JU2022-077
+契約金額：星野：500,000円
+超過控除：(140-180)(3,570-2,770), P15000001, 営業専任案件, P15000001 営業専任案件, T221890020220706170639.pdf, 1]
+[2022/07/21 09:50:01 898][DEBUG][ResultSet] {rset-112242} Result: [T2218800, 開発クラウド各種機能の設計/製造/テストに関する技術支援_木戸, 開発クラウド各種機能の設計/製造/テストに関する技術支援_木戸, 1, C1046, C1046 株式会社キューブシステム
+, 2022/07/01, 2022/07/31, 案件番号：T2201080
+契約金額：木戸850,000円/月
+超過控除：(150-190)(5,660-4,470), P18104601, キューブシステム, P18104601 キューブシステム, T221880020220706171005.pdf, 1]
+[2022/07/21 09:50:01 899][DEBUG][ResultSet] {rset-112242} Result: [T2218700, ブロックチェーン技術評価支援2022Q2-4_ACMC_秋元, ブロックチェーン技術評価支援2022Q2-4_ACMC_秋元, 1, C1033, C1033 NTTデータ先端技術株式会社, 2022/07/11, 2022/09/30, 契約番号：G6S22K006668
+契約金額：秋元/1,600円(時間), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T221870020220707161108.pdf, 1]
+[2022/07/21 09:50:01 899][DEBUG][ResultSet] {rset-112242} Result: [T2218600, ドコモ向けCiRCUSインフラ構築2022年2Q 中ノ瀬 前田, ドコモ向けCiRCUSインフラ構築2022年2Q 中ノ瀬 前田, 1, C1031, C1031 株式会社DTS, 2022/07/01, 2022/07/31, 契約番号：525961
+契約金額：(140-180)
+中ノ瀬 800,000円(5,715/4,444）
+前田 600,000円(4,286/3,333), P15103101, DTS案件, P15103101 DTS案件, T221860020220706170118.pdf, 1]
+[2022/07/21 09:50:01 899][DEBUG][ResultSet] {rset-112242} Result: [T2218500, JICA有償資金協力システム米ドル建て借款の製造工程対応_2022（アルファ）川上・清水・吉田・野村, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）川上・清水・吉田・野村, 1, C1003, C1003 株式会社ＮＴＴデータフィナンシャルテクノロジー, 2022/07/01, 2022/10/31, 契約番号：G6S22K006872
+契約金額：川上800,000円/月・清水800,000円/月
+吉田800,000円/月・野村800,000円/月, P22100301, JICA(NST), P22100301 JICA(NST), T221850020220711105634.pdf, 1]
+[2022/07/21 09:50:01 899][DEBUG][ResultSet] {rset-112242} Result: [T2218400, SE作業支援(統合チーム)22年7月に関するSES契約_小林, SE作業支援(統合チーム)22年7月に関するSES契約_小林, 1, C1005, C1005 エヌ・ティ・ティ・データ中国株式会社, 2022/07/01, 2022/07/31, 契約番号：G6S22K006135
+契約金額：4,000円/時間
+小林4,300/時間, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T221840020220706162147.pdf, 1]
+[2022/07/21 09:50:01 899][DEBUG][ResultSet] {rset-112242} Result: [T2218300, FY22伝票レス開発作業支援7月に関する請負契約_高橋・佐藤, FY22伝票レス開発作業支援7月に関する請負契約_高橋・佐藤, 1, C1005, C1005 エヌ・ティ・ティ・データ中国株式会社, 2022/07/01, 2022/07/31, 契約番号：G6S22K006054
+契約金額：815,000円
+佐藤80万　高橋83万
+, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T221830020220706162118.pdf, 1]
+[2022/07/21 09:50:01 900][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:50:01 900][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:50:01 900][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:02 768][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:50:02 769][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:50:02 769][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2022/07/21 09:50:02 770][DEBUG][StringConverter] Converting 'String' value '1' to type 'String'
+[2022/07/21 09:50:02 771][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:02 771][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 522][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:50:09 523][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@13d59d4e, startIndex=[Ljava.lang.String;@72c104ba, search_ym=[Ljava.lang.String;@2c57bf98, row=[Ljava.lang.String;@6418e81a, forward_search.y=[Ljava.lang.String;@5b18363a, event=[Ljava.lang.String;@21860d37, cont_type=[Ljava.lang.String;@30bcdde0, forward_search.x=[Ljava.lang.String;@1347abd5})
+[2022/07/21 09:50:09 523][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:09 523][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 524][DEBUG][ConvertUtils] Convert string '2022/07/20' to class 'java.lang.String'
+[2022/07/21 09:50:09 524][DEBUG][StringConverter] Converting 'String' value '2022/07/20' to type 'String'
+[2022/07/21 09:50:09 524][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:50:09 524][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:50:09 524][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:09 524][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 525][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@974e661, startIndex=[Ljava.lang.String;@188aadcd, search_ym=[Ljava.lang.String;@4e8f30e1, row=[Ljava.lang.String;@60b833e6, forward_search.y=[Ljava.lang.String;@4ed1867e, event=[Ljava.lang.String;@3f8beac, cont_type=[Ljava.lang.String;@34478e0a, forward_search.x=[Ljava.lang.String;@1541bc67})
+[2022/07/21 09:50:09 525][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:09 525][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 526][DEBUG][ConvertUtils] Convert string '2022/07/20' to class 'java.lang.String'
+[2022/07/21 09:50:09 526][DEBUG][StringConverter] Converting 'String' value '2022/07/20' to type 'String'
+[2022/07/21 09:50:09 526][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:50:09 526][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:50:09 526][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:09 527][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 527][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:50:09 527][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:50:09 527][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:50:09 527][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, cont_from=null, search_ym=2022/07/20, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:50:09 528][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:09 528][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:50:09 528][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:50:09 528][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:50:09 528][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:50:09 528][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:50:09 529][DEBUG][Connection] {conn-112243} Connection
+[2022/07/21 09:50:09 529][DEBUG][Connection] {conn-112243} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:50:09 529][DEBUG][PreparedStatement] {pstm-112244} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:50:09 529][DEBUG][PreparedStatement] {pstm-112244} Parameters: [0, 2022/07/20, 2022/07/20]
+[2022/07/21 09:50:09 530][DEBUG][PreparedStatement] {pstm-112244} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:50:09 531][DEBUG][ResultSet] {rset-112245} ResultSet
+[2022/07/21 09:50:09 531][DEBUG][ResultSet] {rset-112245} Header: [COUNT(*)]
+[2022/07/21 09:50:09 532][DEBUG][ResultSet] {rset-112245} Result: [31]
+[2022/07/21 09:50:09 532][DEBUG][Connection] {conn-112246} Connection
+[2022/07/21 09:50:09 532][DEBUG][Connection] {conn-112246} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:50:09 533][DEBUG][PreparedStatement] {pstm-112247} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:50:09 533][DEBUG][PreparedStatement] {pstm-112247} Parameters: [0, 2022/07/20, 2022/07/20]
+[2022/07/21 09:50:09 533][DEBUG][PreparedStatement] {pstm-112247} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:50:09 535][DEBUG][ResultSet] {rset-112248} ResultSet
+[2022/07/21 09:50:09 535][DEBUG][ResultSet] {rset-112248} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:50:09 536][DEBUG][ResultSet] {rset-112248} Result: [T2228601, ドコモ向けCiRCUSインフラ構築2022年2Q_中ノ瀬・前田_アレス, ドコモ向けCiRCUSインフラ構築2022年2Q_中ノ瀬・前田_アレス, 0, C2065, C2065 アレス, 2022/07/01, 2022/07/31, BP氏名：中ノ瀬聖/前田聡
+契約金額：超過控除(140-180)
+中ノ瀬：770,000円（5500-4277）
+前田：570,000円(4,071-3,166), P15103101, DTS案件, P15103101 DTS案件, T222860120220708115743.pdf, 1]
+[2022/07/21 09:50:09 536][DEBUG][ResultSet] {rset-112248} Result: [T2228503, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）野村_ステラネット, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）野村_ステラネット, 0, C2096, C2096 株式会社ステラネット, 2022/07/01, 2022/07/31, BP氏名：野村恵津子
+契約金額：620,000円/月（固定）, P22100301, JICA(NST), P22100301 JICA(NST), T222850320220708133931.pdf, 1]
+[2022/07/21 09:50:09 536][DEBUG][ResultSet] {rset-112248} Result: [T2228502, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）吉田_新日本システック, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）吉田_新日本システック, 0, C2094, C2094 新日本システック株式会社, 2022/07/01, 2022/07/31, BP氏名：吉田弘和
+契約金額：630,000円/月（固定）, P22100301, JICA(NST), P22100301 JICA(NST), null, null]
+[2022/07/21 09:50:09 536][DEBUG][ResultSet] {rset-112248} Result: [T2228501, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）清水_エービーシー・ジャパン, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）清水_エービーシー, 0, C2095, C2095 株式会社エービーシー・ジャパン, 2022/07/01, 2022/07/31, BP氏名：清水 文彦
+契約金額：630,000円/月, P22100301, JICA(NST), P22100301 JICA(NST), T222850120220708133957.pdf, 1]
+[2022/07/21 09:50:09 536][DEBUG][ResultSet] {rset-112248} Result: [T2228302, FY22伝票レス開発作業支援7月に関する請負契約_佐藤_テックビズ, FY22伝票レス開発作業支援7月に関する請負契約_佐藤_テックビズ, 0, C2085, C2085 テックビズ, 2022/07/01, 2022/07/31, BP氏名：佐藤信吾
+契約金額：740,000円
+超過控除：(140-200/5,280-3,700), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222830220220708113702.pdf, 1]
+[2022/07/21 09:50:09 537][DEBUG][ResultSet] {rset-112248} Result: [T2228301, FY22伝票レス開発作業支援7月に関する請負契約_高橋_スターズシステム, FY22伝票レス開発作業支援7月に関する請負契約_高橋_スターズシステム, 0, C2083, C2083 スターズシステム, 2022/07/01, 2022/07/31, BP氏名：高橋薫
+契約金額：720,000円/月
+超過控除：(140-200/5,140-3,600), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), null, null]
+[2022/07/21 09:50:09 537][DEBUG][ResultSet] {rset-112248} Result: [T2228201, 地銀維持運用2Qに伴う作業支援に関する請負契約1_今井_アイマックス, 地銀維持運用2Qに伴う作業支援に関する請負契約1_今井_アイマックス, 0, C2081, C2081 アイマックス, 2022/07/01, 2022/09/30, BP氏名：今井敦
+契約金額：660,000円/月(固定), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222820120220708113745.pdf, 1]
+[2022/07/21 09:50:09 537][DEBUG][ResultSet] {rset-112248} Result: [T2228102, 地銀維持運用2Qに伴う作業支援に関するSES契約_アルファ様_坂巻_B-Hive, 地銀維持運用2Qに伴う作業支援に関するSES契約_アルファ様_坂巻_B-Hive, 0, C2084, C2084 B-Hive, 2022/07/01, 2022/09/30, BP氏名：坂巻
+契約金額：594,000円
+超過控除：(140-180/3,900-3,120), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222810220220708113807.pdf, 1]
+[2022/07/21 09:50:09 537][DEBUG][ResultSet] {rset-112248} Result: [T2228101, 地銀維持運用2Qに伴う作業支援に関するSES契約_アルファ様_松村_サイア, 地銀維持運用2Qに伴う作業支援に関するSES契約_アルファ様_松村_サイア, 0, C2026, C2026 株式会社サイア, 2022/07/01, 2022/09/30, BP氏名：松村行人
+契約金額：アルファ→サイア/178,240円(固定)
+サイア→松村/160,000円, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222810120220708113828.pdf, 1]
+[2022/07/21 09:50:09 537][DEBUG][ResultSet] {rset-112248} Result: [T2227F01, 法人システムに関するSES契約_伊東_PB, 法人システムに関するSES契約_伊東_PB, 0, C2039, C2039 (株)PE-BANK , 2022/07/01, 2022/09/30, BP氏名：伊東勝広
+契約金額：4,200円/時間, P15000001, 営業専任案件, P15000001 営業専任案件, T2227F0120220708113848.pdf, 1]
+[2022/07/21 09:50:09 538][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:50:09 538][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:50:09 538][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:09 557][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:50:09 557][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:50:09 557][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 558][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 558][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:09 558][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:32 658][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:50:32 658][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@4521cdda, startIndex=[Ljava.lang.String;@68b7acd7, search_ym=[Ljava.lang.String;@5d012d9b, row=[Ljava.lang.String;@361cc74d, event=[Ljava.lang.String;@7d989349, cont_type=[Ljava.lang.String;@289c4939})
+[2022/07/21 09:50:32 658][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:50:32 659][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:50:32 659][DEBUG][ConvertUtils] Convert string '2022/07/20' to class 'java.lang.String'
+[2022/07/21 09:50:32 659][DEBUG][StringConverter] Converting 'String' value '2022/07/20' to type 'String'
+[2022/07/21 09:50:32 659][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:50:32 659][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:50:32 659][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:32 660][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:32 660][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@7ca5d444, startIndex=[Ljava.lang.String;@2c535232, search_ym=[Ljava.lang.String;@15689e2a, row=[Ljava.lang.String;@5f77d83f, event=[Ljava.lang.String;@d222061, cont_type=[Ljava.lang.String;@3bd62135})
+[2022/07/21 09:50:32 660][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:50:32 660][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:50:32 661][DEBUG][ConvertUtils] Convert string '2022/07/20' to class 'java.lang.String'
+[2022/07/21 09:50:32 661][DEBUG][StringConverter] Converting 'String' value '2022/07/20' to type 'String'
+[2022/07/21 09:50:32 661][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:50:32 661][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:50:32 662][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:50:32 662][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:32 662][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:50:32 663][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:50:32 663][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:50:32 663][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, cont_from=null, search_ym=2022/07/20, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:50:32 664][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:32 664][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:50:32 664][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:50:32 664][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:50:32 664][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:50:32 664][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:50:32 665][DEBUG][Connection] {conn-112249} Connection
+[2022/07/21 09:50:32 665][DEBUG][Connection] {conn-112249} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:50:32 665][DEBUG][PreparedStatement] {pstm-112250} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:50:32 665][DEBUG][PreparedStatement] {pstm-112250} Parameters: [0, 2022/07/20, 2022/07/20]
+[2022/07/21 09:50:32 665][DEBUG][PreparedStatement] {pstm-112250} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:50:32 667][DEBUG][ResultSet] {rset-112251} ResultSet
+[2022/07/21 09:50:32 667][DEBUG][ResultSet] {rset-112251} Header: [COUNT(*)]
+[2022/07/21 09:50:32 667][DEBUG][ResultSet] {rset-112251} Result: [31]
+[2022/07/21 09:50:32 668][DEBUG][Connection] {conn-112252} Connection
+[2022/07/21 09:50:32 668][DEBUG][Connection] {conn-112252} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:50:32 669][DEBUG][PreparedStatement] {pstm-112253} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:50:32 669][DEBUG][PreparedStatement] {pstm-112253} Parameters: [0, 2022/07/20, 2022/07/20]
+[2022/07/21 09:50:32 669][DEBUG][PreparedStatement] {pstm-112253} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:50:32 671][DEBUG][ResultSet] {rset-112254} ResultSet
+[2022/07/21 09:50:32 672][DEBUG][ResultSet] {rset-112254} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:50:32 672][DEBUG][ResultSet] {rset-112254} Result: [T2227D01, OMC基盤2022年4月以降(AC502)_佐藤_アレス, OMC基盤2022年4月以降(AC502)_佐藤_アレス, 0, C2065, C2065 アレス, 2022/07/01, 2022/08/31, BP氏名：佐藤奈美
+契約金額：480,000円
+超過控除：(150-190/3,200円-2,526円), P19100701, ＯＭＣ, P19100701 ＯＭＣ, T2227D0120220708113916.pdf, 1]
+[2022/07/21 09:50:32 672][DEBUG][ResultSet] {rset-112254} Result: [T2227901, 営業支援の派遣スタッフの新規契約(派遣)_大野_B-Hive, 営業支援の派遣スタッフの新規契約(派遣)_大野_B-Hive, 0, C2084, C2084 B-Hive, 2022/07/01, 2022/07/31, 営業支援費➁：189,165円
+(内訳：大野さんの給料+残業代+営業支援費＝40万）, P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T222790120220708114030.pdf, 1]
+[2022/07/21 09:50:32 672][DEBUG][ResultSet] {rset-112254} Result: [T2227801, ブロックチェーン技術評価支援2022Q2-3_ACMC_山田_ユニオン, ブロックチェーン技術評価支援2022Q2-3_ACMC_山田_ユニオン, 0, C1043, C1043 (株)ユニオン・テクノロジー, 2022/07/01, 2022/09/30, BP氏名：山田和範
+契約金額：650,000円
+超過控除：(150-190/4,330円-3,420円), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T222780120220708114046.pdf, 1]
+[2022/07/21 09:50:32 673][DEBUG][ResultSet] {rset-112254} Result: [T2227701, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本_犬塚情報, ブロックチェーン技術評価支援2022Q2-2_ACMC_山本_犬塚情報, 0, C2075, C2075 犬塚情報株式会社, 2022/07/01, 2022/09/30, ＢＰ氏名：山本広大
+契約単価：4,900円/時間(15分単位), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T222770120220708114105.pdf, 1]
+[2022/07/21 09:50:32 673][DEBUG][ResultSet] {rset-112254} Result: [T2227501, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下, 0, C2064, C2064 松下　剛, 2022/07/01, 2022/09/30, BP氏名：松下剛
+契約金額：600,000円(税込み)
+超過控除：(140-200/真ん中割)3,208円, P15103101, DTS案件, P15103101 DTS案件, T222750120220708114125.pdf, 1]
+[2022/07/21 09:50:32 673][DEBUG][ResultSet] {rset-112254} Result: [T2227401, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井・口輪野・増田_アレス, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井・口輪野・増田_アレス, 0, C2065, C2065 アレス, 2022/07/01, 2022/07/31, BP氏名：濱田健太/矢筈野颯/坂井勇太/口輪野千華
+/増田大輔
+契約金額：超過控除(140-200/真ん中割)
+濱田：660,000円(3,880)　矢筈野：610,000円(3,580)
+坂井：620,000円(3,640)　口輪野：610,000円(3,580)
+増田：610,000円(3,580), P15103101, DTS案件, P15103101 DTS案件, T222740120220708115330.pdf, 1]
+[2022/07/21 09:50:32 673][DEBUG][ResultSet] {rset-112254} Result: [T2227301, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 0, C2065, C2065 アレス, 2022/07/01, 2022/07/31, BP氏名：梅澤忠/立石昌史/平野碧
+契約金額：超過控除(140-200/真ん中割)
+梅澤：590,000円(3,470)
+立石：650,000円(3,823)
+平野：590,000円(3,470)
+, P15103101, DTS案件, P15103101 DTS案件, T222730120220708115345.pdf, 1]
+[2022/07/21 09:50:32 673][DEBUG][ResultSet] {rset-112254} Result: [T2227101, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木_アイマックス, STELLACUBE、BeSTAcloudの開発・維持に関するソ開請負契約_藤木_アイマックス, 0, C2081, C2081 アイマックス, 2022/07/01, 2022/09/30, BP氏名：藤木信宏
+契約金額：630,000円(固定), P15000001, 営業専任案件, P15000001 営業専任案件, T222710120220708114156.pdf, 1]
+[2022/07/21 09:50:32 674][DEBUG][ResultSet] {rset-112254} Result: [T2227003, 分散系、STELLA、Bcに関する技術支援2Q_友成_新日本システック, 分散系、STELLA、Bcに関する技術支援2Q_友成_新日本システック, 0, C2094, C2094 新日本システック株式会社, 2022/07/01, 2022/09/30, BP氏名：友成 楠人
+契約金額：620,000円
+超過控除：(150-190/4,130-3,260), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, null, null]
+[2022/07/21 09:50:32 674][DEBUG][ResultSet] {rset-112254} Result: [T2227002, 分散系、STELLA、Bcに関する技術支援2Q_菊田・前田・青木_ハイミン, 分散系、STELLA、Bcに関する技術支援2Q_菊田・前田・青木_ハイミン, 0, C2050, C2050 ハイミン・エンタープライズ(株), 2022/07/01, 2022/09/30, BP氏名：菊田利一
+契約金額：4,100/時間
+ ------------------------------
+BP氏名：前田亮
+契約金額：620,000円
+超過控除：(150-180/4,130-3,440)
+ ------------------------------
+BP氏名：青木遊
+契約金額：520,000円
+超過控除：（150-190/3,460-2,730）, P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T222700220220708120027.pdf, 1]
+[2022/07/21 09:50:32 674][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:50:32 674][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:50:32 675][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:50:32 709][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:50:32 709][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:50:32 710][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:32 710][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:32 710][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:50:32 710][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:02 672][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:51:02 673][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@3828bb3f, startIndex=[Ljava.lang.String;@728b8ef2, search_ym=[Ljava.lang.String;@195fccc0, row=[Ljava.lang.String;@4e9e477a, forward_search.y=[Ljava.lang.String;@3312ecd5, event=[Ljava.lang.String;@1dc0185b, cont_type=[Ljava.lang.String;@7a1efeef, forward_search.x=[Ljava.lang.String;@4687c341})
+[2022/07/21 09:51:02 673][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:02 673][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:02 674][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:02 674][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:02 674][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:02 674][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:02 674][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:02 674][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:02 675][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@62d7fb00, startIndex=[Ljava.lang.String;@7f4835c1, search_ym=[Ljava.lang.String;@722c4541, row=[Ljava.lang.String;@ac91d8e, forward_search.y=[Ljava.lang.String;@571be82c, event=[Ljava.lang.String;@69432933, cont_type=[Ljava.lang.String;@79556f17, forward_search.x=[Ljava.lang.String;@3b3228de})
+[2022/07/21 09:51:02 675][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:02 676][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:02 676][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:02 676][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:02 677][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:02 677][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:02 677][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:02 678][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:02 678][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:51:02 678][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:51:02 679][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:51:02 679][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:51:02 679][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:02 680][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:51:02 680][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:02 680][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:51:02 680][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:51:02 680][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:51:02 681][DEBUG][Connection] {conn-112255} Connection
+[2022/07/21 09:51:02 681][DEBUG][Connection] {conn-112255} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:02 681][DEBUG][PreparedStatement] {pstm-112256} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:02 681][DEBUG][PreparedStatement] {pstm-112256} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:02 682][DEBUG][PreparedStatement] {pstm-112256} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:02 683][DEBUG][ResultSet] {rset-112257} ResultSet
+[2022/07/21 09:51:02 683][DEBUG][ResultSet] {rset-112257} Header: [COUNT(*)]
+[2022/07/21 09:51:02 684][DEBUG][ResultSet] {rset-112257} Result: [30]
+[2022/07/21 09:51:02 684][DEBUG][Connection] {conn-112258} Connection
+[2022/07/21 09:51:02 684][DEBUG][Connection] {conn-112258} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:02 685][DEBUG][PreparedStatement] {pstm-112259} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:02 685][DEBUG][PreparedStatement] {pstm-112259} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:02 685][DEBUG][PreparedStatement] {pstm-112259} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:02 687][DEBUG][ResultSet] {rset-112260} ResultSet
+[2022/07/21 09:51:02 688][DEBUG][ResultSet] {rset-112260} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:51:02 688][DEBUG][ResultSet] {rset-112260} Result: [T2224B02, BeSTAcloud　AMLフィルタ更改基盤対応（AC808）_北森_アレス, BeSTAcloud　AMLフィルタ更改基盤対応（AC808）_北森_アレス, 0, C2065, C2065 アレス, 2022/05/01, 2022/06/30, BP氏名：北森丈暉
+契約金額：600,000円
+超過控除：(150-190/4,000円-3,150円), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, T2224B0220220603140122.pdf, 1]
+[2022/07/21 09:51:02 688][DEBUG][ResultSet] {rset-112260} Result: [T2224A02, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田_ユニオン・テクノロジー, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田_ユニオン・テクノロジー, 0, C1043, C1043 (株)ユニオン・テクノロジー, 2022/05/01, 2022/06/30, BP氏名：山田和範
+契約金額：650,000円
+超過控除：(150-190/4,330円-3,420円), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T2224A0220220428113519.pdf, 1]
+[2022/07/21 09:51:02 688][DEBUG][ResultSet] {rset-112260} Result: [T2223501, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋_スターズシステム, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋_スターズシステム, 0, C2083, C2083 スターズシステム, 2022/04/01, 2022/06/30, BP氏名：高橋薫
+契約金額：720,000円/月
+超過控除：(140-200/5,140-3,600), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), null, null]
+[2022/07/21 09:51:02 689][DEBUG][ResultSet] {rset-112260} Result: [T2223401, 地銀維持運用1Qに伴う作業支援に関する請負契約1_今井_アイマックス, 地銀維持運用1Qに伴う作業支援に関する請負契約1_今井_アイマックス, 0, C2081, C2081 アイマックス, 2022/04/01, 2022/06/30, BP氏名：今井敦
+契約金額：660,000円/月(固定), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222340120220406164623.pdf, 1]
+[2022/07/21 09:51:02 689][DEBUG][ResultSet] {rset-112260} Result: [T2223303, 地銀維持運用1Qに伴う作業支援に関するSES契約_坂巻_B-Hive, 地銀維持運用1Qに伴う作業支援に関するSES契約_坂巻_B-Hive, 0, C2084, C2084 B-Hive, 2022/04/01, 2022/06/30, BP氏名：坂巻
+契約金額：594,000円
+超過控除：(140-180/3,900-3,120), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222330320220406164350.pdf, 1]
+[2022/07/21 09:51:02 689][DEBUG][ResultSet] {rset-112260} Result: [T2223301, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村_サイア, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村_サイア, 0, C2026, C2026 株式会社サイア, 2022/04/01, 2022/06/30, BP氏名：松村行人
+契約金額：アルファ→サイア/178,240円(固定)
+サイア→松村/160,000円, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222330120220406170653.pdf, 1]
+[2022/07/21 09:51:02 689][DEBUG][ResultSet] {rset-112260} Result: [T2222E01, ドコモ向けCiRCUSインフラ構築2022年1Q_中ノ瀬・前田_アレス, ドコモ向けCiRCUSインフラ構築2022年1Q_中ノ瀬・前田_アレス, 0, C2065, C2065 アレス, 2022/04/01, 2022/06/30, BP氏名：中ノ瀬聖/前田聡
+契約金額：超過控除(140-180)
+中ノ瀬：770,000円（5500-4277）
+前田：570,000円(4,071-3,166), P15103101, DTS案件, P15103101 DTS案件, T2222E0120220406171407.pdf, 1]
+[2022/07/21 09:51:02 690][DEBUG][ResultSet] {rset-112260} Result: [T2222D01, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下
+, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下
+, 0, C2064, C2064 松下　剛, 2022/04/01, 2022/06/30, BP氏名：松下剛
+契約金額：600,000円(税込み)
+超過控除：(140-200/真ん中割)3,208円, P15103101, DTS案件, P15103101 DTS案件, T2222D0120220406171139.pdf, 1]
+[2022/07/21 09:51:02 690][DEBUG][ResultSet] {rset-112260} Result: [T2222B03, 分散系、STELLA、Bcに関する技術支援4Q_友成_新日本システック, 分散系、STELLA、Bcに関する技術支援4Q_友成_新日本システック, 0, C2094, C2094 新日本システック株式会社, 2022/04/01, 2022/06/30, BP氏名：友成 楠人
+契約金額：620,000円
+超過控除：(150-190/4,130-3,260), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0320220406171204.pdf, 1]
+[2022/07/21 09:51:02 690][DEBUG][ResultSet] {rset-112260} Result: [T2222B02, 分散系、STELLA、Bcに関する技術支援4Q_菊田・前田_ハイミン, 分散系、STELLA、Bcに関する技術支援4Q_菊田・前田_ハイミン, 0, C2050, C2050 ハイミン・エンタープライズ(株), 2022/04/01, 2022/06/30, BP氏名：菊田利一
+契約金額：4,100/時間
+ ------------------------------
+BP氏名：前田亮
+契約金額：620,000円
+超過控除：(150-180/4,130-3,440), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0220220419140247.pdf, 1]
+[2022/07/21 09:51:02 691][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:51:02 691][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:02 691][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:02 972][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:51:02 972][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:51:02 972][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:02 973][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:02 973][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:02 973][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 392][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:51:11 393][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@723f9dc6, startIndex=[Ljava.lang.String;@3666b4f4, search_ym=[Ljava.lang.String;@14e7b5e9, row=[Ljava.lang.String;@da578f3, event=[Ljava.lang.String;@37a052c, cont_type=[Ljava.lang.String;@b8d0a3})
+[2022/07/21 09:51:11 393][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:11 393][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 393][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:11 393][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:11 394][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:11 394][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:11 394][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:11 394][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 395][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@29d965a0, startIndex=[Ljava.lang.String;@f9de288, search_ym=[Ljava.lang.String;@5c1dd532, row=[Ljava.lang.String;@1ae63bda, event=[Ljava.lang.String;@78f0a943, cont_type=[Ljava.lang.String;@18999d77})
+[2022/07/21 09:51:11 395][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:11 395][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 395][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:11 395][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:11 396][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:11 396][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:11 396][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:11 396][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 396][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:51:11 397][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:51:11 397][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:51:11 397][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:51:11 397][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:11 397][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:51:11 397][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:11 398][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:51:11 398][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:51:11 398][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:51:11 398][DEBUG][Connection] {conn-112261} Connection
+[2022/07/21 09:51:11 398][DEBUG][Connection] {conn-112261} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:11 399][DEBUG][PreparedStatement] {pstm-112262} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:11 399][DEBUG][PreparedStatement] {pstm-112262} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:11 399][DEBUG][PreparedStatement] {pstm-112262} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:11 401][DEBUG][ResultSet] {rset-112263} ResultSet
+[2022/07/21 09:51:11 401][DEBUG][ResultSet] {rset-112263} Header: [COUNT(*)]
+[2022/07/21 09:51:11 401][DEBUG][ResultSet] {rset-112263} Result: [30]
+[2022/07/21 09:51:11 402][DEBUG][Connection] {conn-112264} Connection
+[2022/07/21 09:51:11 402][DEBUG][Connection] {conn-112264} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:11 402][DEBUG][PreparedStatement] {pstm-112265} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:11 402][DEBUG][PreparedStatement] {pstm-112265} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:11 403][DEBUG][PreparedStatement] {pstm-112265} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:11 405][DEBUG][ResultSet] {rset-112266} ResultSet
+[2022/07/21 09:51:11 405][DEBUG][ResultSet] {rset-112266} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:51:11 405][DEBUG][ResultSet] {rset-112266} Result: [T2228504, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）速水_ラディアント
+, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）速水_ラディアント, 0, C1053, C1053 ラディアント・ソリューションズ, 2022/06/01, 2022/06/30, BP氏名：速水大地
+契約金額：680,000円/月(固定), P22100301, JICA(NST), P22100301 JICA(NST), null, null]
+[2022/07/21 09:51:11 406][DEBUG][ResultSet] {rset-112266} Result: [T2226A01, 年金システム改修_半田_サイア, 年金システム改修_半田_サイア, 0, C2026, C2026 株式会社サイア, 2022/05/01, 2022/07/31, BP氏名：半田哲司
+ 契約金額：
+ ・80時間以下----0
+ ・80～150時間--3860円×80時間を超えた時間数
+ ・150時間以上--270,200円, P15000001, 営業専任案件, P15000001 営業専任案件, T2226A0120220613165705.pdf, 1]
+[2022/07/21 09:51:11 406][DEBUG][ResultSet] {rset-112266} Result: [T2225C01, OMC基盤2022年4月以降(AC502)_佐藤_アレス, OMC基盤2022年4月以降(AC502)_佐藤_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：佐藤奈美
+契約金額：480,000円
+超過控除：(150-190/3,200円-2,526円), P19100701, ＯＭＣ, P19100701 ＯＭＣ, T2225C0120220603134847.pdf, 1]
+[2022/07/21 09:51:11 406][DEBUG][ResultSet] {rset-112266} Result: [T2225B01, JICA有償資金協力システム米ドル建て借款の製造工程対応_清水_エービーシー・ジャパン, JICA有償資金協力システム米ドル建て借款の製造工程対応_清水_エービーシー・ジャパン, 0, C2095, C2095 株式会社エービーシー・ジャパン, 2022/06/01, 2022/06/30, BP氏名：清水 文彦
+契約金額：630,000円/月, P22100301, JICA(NST), P22100301 JICA(NST), T2225B0120220527145953.pdf, 1]
+[2022/07/21 09:51:11 406][DEBUG][ResultSet] {rset-112266} Result: [T2225A01, FY22伝票レス開発作業支援6月に関する請負契約_佐藤_テックビズ, FY22伝票レス開発作業支援6月に関する請負契約_佐藤_テックビズ, 0, C2085, C2085 テックビズ, 2022/06/01, 2022/06/30, BP氏名：佐藤信吾
+契約金額：740,000円
+超過控除：(140-200/5,280-3,700)
+※4～6月延長, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T2225A0120220603164146.pdf, 1]
+[2022/07/21 09:51:11 406][DEBUG][ResultSet] {rset-112266} Result: [T2225801, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井_アレス, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：濱田健太/矢筈野颯/坂井勇太
+契約金額：超過控除(140-200/真ん中割)
+濱田：660,000円(3,880)
+矢筈野：610,000円(3,580)
+坂井：620,000円(3,640)
+, P15103101, DTS案件, P15103101 DTS案件, T222580120220603135525.pdf, 1]
+[2022/07/21 09:51:11 407][DEBUG][ResultSet] {rset-112266} Result: [T2225701, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：梅澤忠/立石昌史/平野碧
+契約金額：超過控除(140-200/真ん中割)
+梅澤：590,000円(3,470)
+立石：650,000円(3,823)
+平野：590,000円(3,470), P15103101, DTS案件, P15103101 DTS案件, T222570120220603135548.pdf, 1]
+[2022/07/21 09:51:11 407][DEBUG][ResultSet] {rset-112266} Result: [T2225301, きらやかAP開発に関するSES契約_北谷・小林_アイマックス, きらやかAP開発に関するSES契約_北谷・小林_アイマックス, 0, C2081, C2081 アイマックス, 2022/05/01, 2022/09/30, BP氏名：小林信之
+契約金額：600,000円
+超過控除：(140-180/3,330-4,280)
+-------------------------------------------------
+BP氏名：北谷健二
+契約金額：630,000円
+超過控除：(140-180/4,500-3,500), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222530120220516154924.pdf, 1]
+[2022/07/21 09:51:11 407][DEBUG][ResultSet] {rset-112266} Result: [T2225201, 中退共現行システム解析作業_金井塚_サイア, 中退共現行システム解析作業_金井塚_サイア, 0, C2026, C2026 株式会社サイア, 2022/04/01, 2022/09/30, BP氏名：金井塚栄
+契約金額：416,000円
+超過控除：(140-180/4,420円-3,440円)
+※超過控除は62万を時間幅で割った金額, P15000001, 営業専任案件, P15000001 営業専任案件, T222520120220513131921.pdf, 1]
+[2022/07/21 09:51:11 407][DEBUG][ResultSet] {rset-112266} Result: [T2224C01, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎, 0, C2034, C2034 篠崎　泰徳, 2022/04/01, 2022/09/30, BP氏名：篠崎泰徳
+契約金額：670,000円
+超過控除：(150-200/3,350-4,466), P15100501, JASTEM新システム, P15100501 JASTEM新システム, T2224C0120220708134520.pdf, 1]
+[2022/07/21 09:51:11 408][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:51:11 408][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:11 408][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:11 459][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:51:11 459][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:51:11 459][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 460][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 460][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:11 460][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:32 615][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:51:32 615][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@3c076944, startIndex=[Ljava.lang.String;@7bfe729f, search_ym=[Ljava.lang.String;@59fb259f, row=[Ljava.lang.String;@4ed2b15, event=[Ljava.lang.String;@3a73f85, cont_type=[Ljava.lang.String;@bc5cfe4})
+[2022/07/21 09:51:32 615][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:32 615][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:32 616][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:32 616][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:32 616][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:32 616][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:32 616][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:32 616][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:32 617][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@544e9f4c, startIndex=[Ljava.lang.String;@a4bcb2f, search_ym=[Ljava.lang.String;@14cacbf, row=[Ljava.lang.String;@2cebe0e9, event=[Ljava.lang.String;@cffaec7, cont_type=[Ljava.lang.String;@58391ec4})
+[2022/07/21 09:51:32 618][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:32 618][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:32 618][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:32 618][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:32 618][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:32 619][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:32 619][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:32 619][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:32 620][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:51:32 620][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:51:32 621][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:51:32 621][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:51:32 621][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:32 621][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:51:32 622][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:32 622][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:51:32 622][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:51:32 622][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:51:32 623][DEBUG][Connection] {conn-112267} Connection
+[2022/07/21 09:51:32 623][DEBUG][Connection] {conn-112267} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:32 624][DEBUG][PreparedStatement] {pstm-112268} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:32 624][DEBUG][PreparedStatement] {pstm-112268} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:32 624][DEBUG][PreparedStatement] {pstm-112268} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:32 626][DEBUG][ResultSet] {rset-112269} ResultSet
+[2022/07/21 09:51:32 627][DEBUG][ResultSet] {rset-112269} Header: [COUNT(*)]
+[2022/07/21 09:51:32 627][DEBUG][ResultSet] {rset-112269} Result: [30]
+[2022/07/21 09:51:32 628][DEBUG][Connection] {conn-112270} Connection
+[2022/07/21 09:51:32 628][DEBUG][Connection] {conn-112270} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:32 629][DEBUG][PreparedStatement] {pstm-112271} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:32 629][DEBUG][PreparedStatement] {pstm-112271} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:32 629][DEBUG][PreparedStatement] {pstm-112271} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:32 632][DEBUG][ResultSet] {rset-112272} ResultSet
+[2022/07/21 09:51:32 633][DEBUG][ResultSet] {rset-112272} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:51:32 633][DEBUG][ResultSet] {rset-112272} Result: [T2224B02, BeSTAcloud　AMLフィルタ更改基盤対応（AC808）_北森_アレス, BeSTAcloud　AMLフィルタ更改基盤対応（AC808）_北森_アレス, 0, C2065, C2065 アレス, 2022/05/01, 2022/06/30, BP氏名：北森丈暉
+契約金額：600,000円
+超過控除：(150-190/4,000円-3,150円), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, T2224B0220220603140122.pdf, 1]
+[2022/07/21 09:51:32 634][DEBUG][ResultSet] {rset-112272} Result: [T2224A02, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田_ユニオン・テクノロジー, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田_ユニオン・テクノロジー, 0, C1043, C1043 (株)ユニオン・テクノロジー, 2022/05/01, 2022/06/30, BP氏名：山田和範
+契約金額：650,000円
+超過控除：(150-190/4,330円-3,420円), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T2224A0220220428113519.pdf, 1]
+[2022/07/21 09:51:32 634][DEBUG][ResultSet] {rset-112272} Result: [T2223501, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋_スターズシステム, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋_スターズシステム, 0, C2083, C2083 スターズシステム, 2022/04/01, 2022/06/30, BP氏名：高橋薫
+契約金額：720,000円/月
+超過控除：(140-200/5,140-3,600), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), null, null]
+[2022/07/21 09:51:32 634][DEBUG][ResultSet] {rset-112272} Result: [T2223401, 地銀維持運用1Qに伴う作業支援に関する請負契約1_今井_アイマックス, 地銀維持運用1Qに伴う作業支援に関する請負契約1_今井_アイマックス, 0, C2081, C2081 アイマックス, 2022/04/01, 2022/06/30, BP氏名：今井敦
+契約金額：660,000円/月(固定), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222340120220406164623.pdf, 1]
+[2022/07/21 09:51:32 635][DEBUG][ResultSet] {rset-112272} Result: [T2223303, 地銀維持運用1Qに伴う作業支援に関するSES契約_坂巻_B-Hive, 地銀維持運用1Qに伴う作業支援に関するSES契約_坂巻_B-Hive, 0, C2084, C2084 B-Hive, 2022/04/01, 2022/06/30, BP氏名：坂巻
+契約金額：594,000円
+超過控除：(140-180/3,900-3,120), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222330320220406164350.pdf, 1]
+[2022/07/21 09:51:32 635][DEBUG][ResultSet] {rset-112272} Result: [T2223301, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村_サイア, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村_サイア, 0, C2026, C2026 株式会社サイア, 2022/04/01, 2022/06/30, BP氏名：松村行人
+契約金額：アルファ→サイア/178,240円(固定)
+サイア→松村/160,000円, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222330120220406170653.pdf, 1]
+[2022/07/21 09:51:32 635][DEBUG][ResultSet] {rset-112272} Result: [T2222E01, ドコモ向けCiRCUSインフラ構築2022年1Q_中ノ瀬・前田_アレス, ドコモ向けCiRCUSインフラ構築2022年1Q_中ノ瀬・前田_アレス, 0, C2065, C2065 アレス, 2022/04/01, 2022/06/30, BP氏名：中ノ瀬聖/前田聡
+契約金額：超過控除(140-180)
+中ノ瀬：770,000円（5500-4277）
+前田：570,000円(4,071-3,166), P15103101, DTS案件, P15103101 DTS案件, T2222E0120220406171407.pdf, 1]
+[2022/07/21 09:51:32 636][DEBUG][ResultSet] {rset-112272} Result: [T2222D01, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下
+, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下
+, 0, C2064, C2064 松下　剛, 2022/04/01, 2022/06/30, BP氏名：松下剛
+契約金額：600,000円(税込み)
+超過控除：(140-200/真ん中割)3,208円, P15103101, DTS案件, P15103101 DTS案件, T2222D0120220406171139.pdf, 1]
+[2022/07/21 09:51:32 636][DEBUG][ResultSet] {rset-112272} Result: [T2222B03, 分散系、STELLA、Bcに関する技術支援4Q_友成_新日本システック, 分散系、STELLA、Bcに関する技術支援4Q_友成_新日本システック, 0, C2094, C2094 新日本システック株式会社, 2022/04/01, 2022/06/30, BP氏名：友成 楠人
+契約金額：620,000円
+超過控除：(150-190/4,130-3,260), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0320220406171204.pdf, 1]
+[2022/07/21 09:51:32 636][DEBUG][ResultSet] {rset-112272} Result: [T2222B02, 分散系、STELLA、Bcに関する技術支援4Q_菊田・前田_ハイミン, 分散系、STELLA、Bcに関する技術支援4Q_菊田・前田_ハイミン, 0, C2050, C2050 ハイミン・エンタープライズ(株), 2022/04/01, 2022/06/30, BP氏名：菊田利一
+契約金額：4,100/時間
+ ------------------------------
+BP氏名：前田亮
+契約金額：620,000円
+超過控除：(150-180/4,130-3,440), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0220220419140247.pdf, 1]
+[2022/07/21 09:51:32 637][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:51:32 637][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:32 638][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:32 658][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:51:32 659][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:51:32 659][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:32 659][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:32 659][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:32 660][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 508][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:51:40 509][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@7ce3eba0, startIndex=[Ljava.lang.String;@608f6f96, search_ym=[Ljava.lang.String;@6f0c102a, row=[Ljava.lang.String;@20bbd625, event=[Ljava.lang.String;@43e68779, cont_type=[Ljava.lang.String;@588eb34c})
+[2022/07/21 09:51:40 509][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:40 509][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 510][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:40 510][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:40 510][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:40 510][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:40 510][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:40 510][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 511][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@570c7537, startIndex=[Ljava.lang.String;@29f88b0d, search_ym=[Ljava.lang.String;@5ed20c04, row=[Ljava.lang.String;@73ebc041, event=[Ljava.lang.String;@477aa6c6, cont_type=[Ljava.lang.String;@2ab7edc7})
+[2022/07/21 09:51:40 511][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:40 511][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 512][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:40 512][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:40 512][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:40 512][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:40 512][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:40 512][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 513][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:51:40 513][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:51:40 513][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:51:40 513][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:51:40 513][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:40 514][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:51:40 514][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:40 514][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:51:40 514][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:51:40 514][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:51:40 514][DEBUG][Connection] {conn-112273} Connection
+[2022/07/21 09:51:40 515][DEBUG][Connection] {conn-112273} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:40 515][DEBUG][PreparedStatement] {pstm-112274} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:40 515][DEBUG][PreparedStatement] {pstm-112274} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:40 515][DEBUG][PreparedStatement] {pstm-112274} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:40 517][DEBUG][ResultSet] {rset-112275} ResultSet
+[2022/07/21 09:51:40 517][DEBUG][ResultSet] {rset-112275} Header: [COUNT(*)]
+[2022/07/21 09:51:40 517][DEBUG][ResultSet] {rset-112275} Result: [30]
+[2022/07/21 09:51:40 518][DEBUG][Connection] {conn-112276} Connection
+[2022/07/21 09:51:40 518][DEBUG][Connection] {conn-112276} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:40 518][DEBUG][PreparedStatement] {pstm-112277} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:40 519][DEBUG][PreparedStatement] {pstm-112277} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:40 519][DEBUG][PreparedStatement] {pstm-112277} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:40 521][DEBUG][ResultSet] {rset-112278} ResultSet
+[2022/07/21 09:51:40 521][DEBUG][ResultSet] {rset-112278} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:51:40 522][DEBUG][ResultSet] {rset-112278} Result: [T2228504, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）速水_ラディアント
+, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）速水_ラディアント, 0, C1053, C1053 ラディアント・ソリューションズ, 2022/06/01, 2022/06/30, BP氏名：速水大地
+契約金額：680,000円/月(固定), P22100301, JICA(NST), P22100301 JICA(NST), null, null]
+[2022/07/21 09:51:40 522][DEBUG][ResultSet] {rset-112278} Result: [T2226A01, 年金システム改修_半田_サイア, 年金システム改修_半田_サイア, 0, C2026, C2026 株式会社サイア, 2022/05/01, 2022/07/31, BP氏名：半田哲司
+ 契約金額：
+ ・80時間以下----0
+ ・80～150時間--3860円×80時間を超えた時間数
+ ・150時間以上--270,200円, P15000001, 営業専任案件, P15000001 営業専任案件, T2226A0120220613165705.pdf, 1]
+[2022/07/21 09:51:40 522][DEBUG][ResultSet] {rset-112278} Result: [T2225C01, OMC基盤2022年4月以降(AC502)_佐藤_アレス, OMC基盤2022年4月以降(AC502)_佐藤_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：佐藤奈美
+契約金額：480,000円
+超過控除：(150-190/3,200円-2,526円), P19100701, ＯＭＣ, P19100701 ＯＭＣ, T2225C0120220603134847.pdf, 1]
+[2022/07/21 09:51:40 522][DEBUG][ResultSet] {rset-112278} Result: [T2225B01, JICA有償資金協力システム米ドル建て借款の製造工程対応_清水_エービーシー・ジャパン, JICA有償資金協力システム米ドル建て借款の製造工程対応_清水_エービーシー・ジャパン, 0, C2095, C2095 株式会社エービーシー・ジャパン, 2022/06/01, 2022/06/30, BP氏名：清水 文彦
+契約金額：630,000円/月, P22100301, JICA(NST), P22100301 JICA(NST), T2225B0120220527145953.pdf, 1]
+[2022/07/21 09:51:40 522][DEBUG][ResultSet] {rset-112278} Result: [T2225A01, FY22伝票レス開発作業支援6月に関する請負契約_佐藤_テックビズ, FY22伝票レス開発作業支援6月に関する請負契約_佐藤_テックビズ, 0, C2085, C2085 テックビズ, 2022/06/01, 2022/06/30, BP氏名：佐藤信吾
+契約金額：740,000円
+超過控除：(140-200/5,280-3,700)
+※4～6月延長, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T2225A0120220603164146.pdf, 1]
+[2022/07/21 09:51:40 523][DEBUG][ResultSet] {rset-112278} Result: [T2225801, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井_アレス, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：濱田健太/矢筈野颯/坂井勇太
+契約金額：超過控除(140-200/真ん中割)
+濱田：660,000円(3,880)
+矢筈野：610,000円(3,580)
+坂井：620,000円(3,640)
+, P15103101, DTS案件, P15103101 DTS案件, T222580120220603135525.pdf, 1]
+[2022/07/21 09:51:40 523][DEBUG][ResultSet] {rset-112278} Result: [T2225701, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：梅澤忠/立石昌史/平野碧
+契約金額：超過控除(140-200/真ん中割)
+梅澤：590,000円(3,470)
+立石：650,000円(3,823)
+平野：590,000円(3,470), P15103101, DTS案件, P15103101 DTS案件, T222570120220603135548.pdf, 1]
+[2022/07/21 09:51:40 523][DEBUG][ResultSet] {rset-112278} Result: [T2225301, きらやかAP開発に関するSES契約_北谷・小林_アイマックス, きらやかAP開発に関するSES契約_北谷・小林_アイマックス, 0, C2081, C2081 アイマックス, 2022/05/01, 2022/09/30, BP氏名：小林信之
+契約金額：600,000円
+超過控除：(140-180/3,330-4,280)
+-------------------------------------------------
+BP氏名：北谷健二
+契約金額：630,000円
+超過控除：(140-180/4,500-3,500), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222530120220516154924.pdf, 1]
+[2022/07/21 09:51:40 523][DEBUG][ResultSet] {rset-112278} Result: [T2225201, 中退共現行システム解析作業_金井塚_サイア, 中退共現行システム解析作業_金井塚_サイア, 0, C2026, C2026 株式会社サイア, 2022/04/01, 2022/09/30, BP氏名：金井塚栄
+契約金額：416,000円
+超過控除：(140-180/4,420円-3,440円)
+※超過控除は62万を時間幅で割った金額, P15000001, 営業専任案件, P15000001 営業専任案件, T222520120220513131921.pdf, 1]
+[2022/07/21 09:51:40 523][DEBUG][ResultSet] {rset-112278} Result: [T2224C01, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎, 0, C2034, C2034 篠崎　泰徳, 2022/04/01, 2022/09/30, BP氏名：篠崎泰徳
+契約金額：670,000円
+超過控除：(150-200/3,350-4,466), P15100501, JASTEM新システム, P15100501 JASTEM新システム, T2224C0120220708134520.pdf, 1]
+[2022/07/21 09:51:40 524][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:51:40 524][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:40 524][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:40 539][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:51:40 540][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:51:40 540][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 540][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 540][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:40 541][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:58 267][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:51:58 268][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@15fdce22, startIndex=[Ljava.lang.String;@373f2322, search_ym=[Ljava.lang.String;@2443bcd7, row=[Ljava.lang.String;@e9b7b9b, event=[Ljava.lang.String;@75ec38b4, cont_type=[Ljava.lang.String;@3b042318})
+[2022/07/21 09:51:58 268][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:58 268][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:58 268][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:58 268][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:58 269][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:58 269][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:58 269][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:58 269][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:58 269][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@21895ab, startIndex=[Ljava.lang.String;@570a71d0, search_ym=[Ljava.lang.String;@4337ca1d, row=[Ljava.lang.String;@59b13d80, event=[Ljava.lang.String;@1fc25ed0, cont_type=[Ljava.lang.String;@1b422809})
+[2022/07/21 09:51:58 270][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:58 270][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:58 270][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:51:58 270][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:51:58 270][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:51:58 271][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:51:58 271][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:51:58 271][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:58 271][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:51:58 271][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:51:58 272][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:51:58 272][DEBUG][ApBLogicAction] BLogicParams:{startIndex=10, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:51:58 272][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:58 272][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:51:58 272][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:58 272][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:51:58 273][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:51:58 273][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:51:58 273][DEBUG][Connection] {conn-112279} Connection
+[2022/07/21 09:51:58 273][DEBUG][Connection] {conn-112279} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:58 274][DEBUG][PreparedStatement] {pstm-112280} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:51:58 274][DEBUG][PreparedStatement] {pstm-112280} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:58 274][DEBUG][PreparedStatement] {pstm-112280} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:58 275][DEBUG][ResultSet] {rset-112281} ResultSet
+[2022/07/21 09:51:58 276][DEBUG][ResultSet] {rset-112281} Header: [COUNT(*)]
+[2022/07/21 09:51:58 276][DEBUG][ResultSet] {rset-112281} Result: [30]
+[2022/07/21 09:51:58 276][DEBUG][Connection] {conn-112282} Connection
+[2022/07/21 09:51:58 277][DEBUG][Connection] {conn-112282} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:58 277][DEBUG][PreparedStatement] {pstm-112283} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:51:58 277][DEBUG][PreparedStatement] {pstm-112283} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:51:58 277][DEBUG][PreparedStatement] {pstm-112283} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:51:58 280][DEBUG][ResultSet] {rset-112284} ResultSet
+[2022/07/21 09:51:58 280][DEBUG][ResultSet] {rset-112284} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:51:58 280][DEBUG][ResultSet] {rset-112284} Result: [T2224B02, BeSTAcloud　AMLフィルタ更改基盤対応（AC808）_北森_アレス, BeSTAcloud　AMLフィルタ更改基盤対応（AC808）_北森_アレス, 0, C2065, C2065 アレス, 2022/05/01, 2022/06/30, BP氏名：北森丈暉
+契約金額：600,000円
+超過控除：(150-190/4,000円-3,150円), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, T2224B0220220603140122.pdf, 1]
+[2022/07/21 09:51:58 281][DEBUG][ResultSet] {rset-112284} Result: [T2224A02, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田_ユニオン・テクノロジー, ブロックチェーン技術評価支援2022Q1-3_ACMC_山田_ユニオン・テクノロジー, 0, C1043, C1043 (株)ユニオン・テクノロジー, 2022/05/01, 2022/06/30, BP氏名：山田和範
+契約金額：650,000円
+超過控除：(150-190/4,330円-3,420円), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T2224A0220220428113519.pdf, 1]
+[2022/07/21 09:51:58 281][DEBUG][ResultSet] {rset-112284} Result: [T2223501, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋_スターズシステム, 地銀維持運用1Qに伴う作業支援に関する請負契約2_高橋_スターズシステム, 0, C2083, C2083 スターズシステム, 2022/04/01, 2022/06/30, BP氏名：高橋薫
+契約金額：720,000円/月
+超過控除：(140-200/5,140-3,600), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), null, null]
+[2022/07/21 09:51:58 281][DEBUG][ResultSet] {rset-112284} Result: [T2223401, 地銀維持運用1Qに伴う作業支援に関する請負契約1_今井_アイマックス, 地銀維持運用1Qに伴う作業支援に関する請負契約1_今井_アイマックス, 0, C2081, C2081 アイマックス, 2022/04/01, 2022/06/30, BP氏名：今井敦
+契約金額：660,000円/月(固定), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222340120220406164623.pdf, 1]
+[2022/07/21 09:51:58 281][DEBUG][ResultSet] {rset-112284} Result: [T2223303, 地銀維持運用1Qに伴う作業支援に関するSES契約_坂巻_B-Hive, 地銀維持運用1Qに伴う作業支援に関するSES契約_坂巻_B-Hive, 0, C2084, C2084 B-Hive, 2022/04/01, 2022/06/30, BP氏名：坂巻
+契約金額：594,000円
+超過控除：(140-180/3,900-3,120), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222330320220406164350.pdf, 1]
+[2022/07/21 09:51:58 281][DEBUG][ResultSet] {rset-112284} Result: [T2223301, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村_サイア, 地銀維持運用1Qに伴う作業支援に関するSES契約_松村_サイア, 0, C2026, C2026 株式会社サイア, 2022/04/01, 2022/06/30, BP氏名：松村行人
+契約金額：アルファ→サイア/178,240円(固定)
+サイア→松村/160,000円, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222330120220406170653.pdf, 1]
+[2022/07/21 09:51:58 282][DEBUG][ResultSet] {rset-112284} Result: [T2222E01, ドコモ向けCiRCUSインフラ構築2022年1Q_中ノ瀬・前田_アレス, ドコモ向けCiRCUSインフラ構築2022年1Q_中ノ瀬・前田_アレス, 0, C2065, C2065 アレス, 2022/04/01, 2022/06/30, BP氏名：中ノ瀬聖/前田聡
+契約金額：超過控除(140-180)
+中ノ瀬：770,000円（5500-4277）
+前田：570,000円(4,071-3,166), P15103101, DTS案件, P15103101 DTS案件, T2222E0120220406171407.pdf, 1]
+[2022/07/21 09:51:58 282][DEBUG][ResultSet] {rset-112284} Result: [T2222D01, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下
+, 明治安田生命保険相互会社様向けシステム開発・保守作業_松下
+, 0, C2064, C2064 松下　剛, 2022/04/01, 2022/06/30, BP氏名：松下剛
+契約金額：600,000円(税込み)
+超過控除：(140-200/真ん中割)3,208円, P15103101, DTS案件, P15103101 DTS案件, T2222D0120220406171139.pdf, 1]
+[2022/07/21 09:51:58 282][DEBUG][ResultSet] {rset-112284} Result: [T2222B03, 分散系、STELLA、Bcに関する技術支援4Q_友成_新日本システック, 分散系、STELLA、Bcに関する技術支援4Q_友成_新日本システック, 0, C2094, C2094 新日本システック株式会社, 2022/04/01, 2022/06/30, BP氏名：友成 楠人
+契約金額：620,000円
+超過控除：(150-190/4,130-3,260), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0320220406171204.pdf, 1]
+[2022/07/21 09:51:58 282][DEBUG][ResultSet] {rset-112284} Result: [T2222B02, 分散系、STELLA、Bcに関する技術支援4Q_菊田・前田_ハイミン, 分散系、STELLA、Bcに関する技術支援4Q_菊田・前田_ハイミン, 0, C2050, C2050 ハイミン・エンタープライズ(株), 2022/04/01, 2022/06/30, BP氏名：菊田利一
+契約金額：4,100/時間
+ ------------------------------
+BP氏名：前田亮
+契約金額：620,000円
+超過控除：(150-180/4,130-3,440), P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0220220419140247.pdf, 1]
+[2022/07/21 09:51:58 283][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:51:58 283][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:51:58 283][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:51:58 301][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:51:58 301][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:51:58 302][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:58 302][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:58 302][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:51:58 302][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:04 748][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:52:04 749][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@76d55c6b, startIndex=[Ljava.lang.String;@23952802, search_ym=[Ljava.lang.String;@4c570a4c, row=[Ljava.lang.String;@2029bd32, event=[Ljava.lang.String;@7cc38b58, cont_type=[Ljava.lang.String;@769c79fa})
+[2022/07/21 09:52:04 749][DEBUG][ConvertUtils] Convert string '20' to class 'java.lang.String'
+[2022/07/21 09:52:04 749][DEBUG][StringConverter] Converting 'String' value '20' to type 'String'
+[2022/07/21 09:52:04 749][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:52:04 749][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:52:04 750][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:52:04 750][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:52:04 750][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:52:04 750][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:04 751][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@fb92ab6, startIndex=[Ljava.lang.String;@1a7fd112, search_ym=[Ljava.lang.String;@70380f32, row=[Ljava.lang.String;@183ae665, event=[Ljava.lang.String;@5e10834e, cont_type=[Ljava.lang.String;@3a833edf})
+[2022/07/21 09:52:04 751][DEBUG][ConvertUtils] Convert string '20' to class 'java.lang.String'
+[2022/07/21 09:52:04 751][DEBUG][StringConverter] Converting 'String' value '20' to type 'String'
+[2022/07/21 09:52:04 751][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:52:04 752][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:52:04 752][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:52:04 752][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:52:04 752][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:52:04 753][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:04 753][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:52:04 753][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:52:04 753][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:52:04 753][DEBUG][ApBLogicAction] BLogicParams:{startIndex=20, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:52:04 754][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:52:04 754][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:52:04 754][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:52:04 754][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:52:04 754][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:52:04 754][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:52:04 755][DEBUG][Connection] {conn-112285} Connection
+[2022/07/21 09:52:04 755][DEBUG][Connection] {conn-112285} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:52:04 755][DEBUG][PreparedStatement] {pstm-112286} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:52:04 756][DEBUG][PreparedStatement] {pstm-112286} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:52:04 756][DEBUG][PreparedStatement] {pstm-112286} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:52:04 757][DEBUG][ResultSet] {rset-112287} ResultSet
+[2022/07/21 09:52:04 758][DEBUG][ResultSet] {rset-112287} Header: [COUNT(*)]
+[2022/07/21 09:52:04 758][DEBUG][ResultSet] {rset-112287} Result: [30]
+[2022/07/21 09:52:04 758][DEBUG][Connection] {conn-112288} Connection
+[2022/07/21 09:52:04 759][DEBUG][Connection] {conn-112288} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:52:04 759][DEBUG][PreparedStatement] {pstm-112289} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:52:04 759][DEBUG][PreparedStatement] {pstm-112289} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:52:04 759][DEBUG][PreparedStatement] {pstm-112289} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:52:04 761][DEBUG][ResultSet] {rset-112290} ResultSet
+[2022/07/21 09:52:04 762][DEBUG][ResultSet] {rset-112290} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:52:04 762][DEBUG][ResultSet] {rset-112290} Result: [T2222B01, 分散系、STELLA、Bcに関する技術支援4Q_鈴木_PB, 分散系、STELLA、Bcに関する技術支援4Q_鈴木_PB, 0, C2039, C2039 (株)PE-BANK , 2022/04/01, 2022/06/30, BP氏名：鈴木祥悟
+契約金額：4,200円/時間, P09100301, 地銀共同基盤NST, P09100301 地銀共同基盤NST, T2222B0120220407093702.pdf, 1]
+[2022/07/21 09:52:04 763][DEBUG][ResultSet] {rset-112290} Result: [T2222503, 営業支援の派遣スタッフの新規契約(派遣)_大野_B-Hive, 営業支援の派遣スタッフの新規契約(派遣)_大野_B-Hive, 0, C2084, C2084 B-Hive, 2022/06/01, 2022/06/30, 営業支援費➁：197,404円
+(内訳：大野さんの給料+残業代+営業支援費＝40万）
+, P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T222790220220711095739.pdf, 1]
+[2022/07/21 09:52:04 763][DEBUG][ResultSet] {rset-112290} Result: [T2222401, ブロックチェーン技術評価支援2022Q1-2_ACMC_山本_犬塚情報, ブロックチェーン技術評価支援2022Q1-2_ACMC_山本_犬塚情報, 0, C2075, C2075 犬塚情報株式会社, 2022/04/01, 2022/06/30, ＢＰ氏名：山本広大
+契約単価：4,900円/時間(15分単位), P15103301, NTTデータ先端技術, P15103301 NTTデータ先端技術, T222240120220406170913.pdf, 1]
+[2022/07/21 09:52:04 763][DEBUG][ResultSet] {rset-112290} Result: [T2222202, 地銀共同基盤維持2022年1Q(1)(AC806)_河合, 地銀共同基盤維持2022年1Q(1)(AC806)_河合, 0, C2059, C2059 河合　聡, 2022/04/01, 2022/06/30, BP氏名：河合聡
+契約金額：620,000円(固定), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, null, null]
+[2022/07/21 09:52:04 763][DEBUG][ResultSet] {rset-112290} Result: [T2222201, 地銀共同基盤維持2022年1Q(1)(AC806)_小宮_ブリックス, 地銀共同基盤維持2022年1Q(1)(AC806)_小宮_ブリックス, 0, C2058, C2058 合同会社ブリックス, 2022/04/01, 2022/06/30, BP氏名：小宮聡
+契約金額：690,000円(固定), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, T222220120220406170943.pdf, 1]
+[2022/07/21 09:52:04 763][DEBUG][ResultSet] {rset-112290} Result: [T2222101, 地銀クラウド維持2022年1Q(AC805)_藤木_アイマックス, 地銀クラウド維持2022年1Q(AC805)_藤木_アイマックス, 0, C2081, C2081 アイマックス, 2022/04/01, 2022/06/30, BP氏名：藤木信宏
+契約金額：630,000円(固定), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, T222210120220406164545.pdf, 1]
+[2022/07/21 09:52:04 764][DEBUG][ResultSet] {rset-112290} Result: [T2221E01, SCBC基盤維持2022年1Q(AC802)_石山_サプライ, SCBC基盤維持2022年1Q(AC802)_石山_サプライ, 0, C1037, C1037 株式会社サプライ, 2022/04/01, 2022/06/30, BP氏名：石山秀雄
+契約金額：570,000円(固定), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, T2221E0120220406170747.pdf, 1]
+[2022/07/21 09:52:04 764][DEBUG][ResultSet] {rset-112290} Result: [T2221C01, Florida維持保守FY21Q4に関するSES契約_鷺, Florida維持保守FY21Q4に関するSES契約_鷺, 0, C2086, C2086 鷺　章, 2022/04/01, 2022/06/30, BP氏名：鷺章
+契約金額：715,000円(固定), P20100102, Florida案件, P20100102 Florida案件, T2221C0120220406171022.pdf, 1]
+[2022/07/21 09:52:04 764][DEBUG][ResultSet] {rset-112290} Result: [T2221A01, 法人システムに関するSES契約_伊東_PB, 法人システムに関するSES契約_伊東_PB, 0, C2039, C2039 (株)PE-BANK , 2022/04/01, 2022/06/30, BP氏名：伊東勝広
+契約金額：4,200円/時間, P15000001, 営業専任案件, P15000001 営業専任案件, T2221A0120220407093719.pdf, 1]
+[2022/07/21 09:52:04 764][DEBUG][ResultSet] {rset-112290} Result: [T2221201, NCB仮想基盤増設対応(AC836)_澤田_ピクセルソリューションズ, NCB仮想基盤増設対応(AC836)_澤田_ピクセルソリューションズ, 0, C2047, C2047 ピクセルソリューションズ(株), 2022/04/01, 2022/06/30, BP氏名：澤田章太郎
+契約金額：790,000円/月
+超過控除：(150-190/5,260-4,150), P09100701, 地銀共同フロンティア, P09100701 地銀共同フロンティア, null, null]
+[2022/07/21 09:52:04 765][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:52:04 765][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:52:04 765][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:52:04 838][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:52:04 839][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:52:04 839][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:04 839][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:04 840][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:04 840][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 236][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contractListDSP.do
+[2022/07/21 09:52:08 237][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@54450cc0, startIndex=[Ljava.lang.String;@428d64ec, search_ym=[Ljava.lang.String;@372f9550, row=[Ljava.lang.String;@d7e2ab9, event=[Ljava.lang.String;@71a104da, cont_type=[Ljava.lang.String;@5822b406})
+[2022/07/21 09:52:08 237][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:52:08 237][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 237][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:52:08 237][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:52:08 237][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:52:08 238][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:52:08 238][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:52:08 238][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 238][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {r=[Ljava.lang.String;@13ec3f47, startIndex=[Ljava.lang.String;@6f3be461, search_ym=[Ljava.lang.String;@1645ba88, row=[Ljava.lang.String;@5b0aaec2, event=[Ljava.lang.String;@29eeb4e3, cont_type=[Ljava.lang.String;@19465553})
+[2022/07/21 09:52:08 239][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:52:08 239][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 239][DEBUG][ConvertUtils] Convert string '2022/06/07' to class 'java.lang.String'
+[2022/07/21 09:52:08 239][DEBUG][StringConverter] Converting 'String' value '2022/06/07' to type 'String'
+[2022/07/21 09:52:08 239][DEBUG][ConvertUtils] Convert string '10' to class 'java.lang.String'
+[2022/07/21 09:52:08 240][DEBUG][StringConverter] Converting 'String' value '10' to type 'String'
+[2022/07/21 09:52:08 240][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/07/21 09:52:08 240][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 240][WARN][ValidatorResources] Form '/ac_contList_schBLC' not found for locale 'ja'
+[2022/07/21 09:52:08 240][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_contList_schBLC] ***
+[2022/07/21 09:52:08 241][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/07/21 09:52:08 241][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, cont_from=null, search_ym=2022/06/07, row=10, cont_type=0, uvo=jp.co.alphacmc.alphaact.common.ApUVO@2038051e, option=0, cont_to=null}
+[2022/07/21 09:52:08 241][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:52:08 241][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/07/21 09:52:08 241][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:52:08 241][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/07/21 09:52:08 242][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/07/21 09:52:08 242][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/07/21 09:52:08 242][DEBUG][Connection] {conn-112291} Connection
+[2022/07/21 09:52:08 242][DEBUG][Connection] {conn-112291} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:52:08 242][DEBUG][PreparedStatement] {pstm-112292} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc    )    
+[2022/07/21 09:52:08 243][DEBUG][PreparedStatement] {pstm-112292} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:52:08 243][DEBUG][PreparedStatement] {pstm-112292} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:52:08 244][DEBUG][ResultSet] {rset-112293} ResultSet
+[2022/07/21 09:52:08 245][DEBUG][ResultSet] {rset-112293} Header: [COUNT(*)]
+[2022/07/21 09:52:08 245][DEBUG][ResultSet] {rset-112293} Result: [30]
+[2022/07/21 09:52:08 245][DEBUG][Connection] {conn-112294} Connection
+[2022/07/21 09:52:08 246][DEBUG][Connection] {conn-112294} Preparing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:52:08 246][DEBUG][PreparedStatement] {pstm-112295} Executing Statement:        SELECT         cont.CONTRACT_NO AS CONTRACT_NO,         cont.CONT_NAME AS CONT_NAME,         cont.CONT_NICK AS CONT_NICK,         cont.CONT_TYPE AS CONT_TYPE,         cont.CONTRACTOR_NO AS CONTRACTOR_NO,         cust.CONTRACTOR_NO || ' ' || cust.CONTRACTOR_NAME AS SELECT_CONTRACTORLIST,      TO_CHAR(cont.CONT_FROM, 'yyyy/mm/dd') AS CONT_FROM,      TO_CHAR(cont.CONT_TO, 'yyyy/mm/dd') AS CONT_TO,      cont.CONT_MEMO AS CONT_MEMO,      pro.PROJECTID,      pro.PROJECTNAME,      pro.PROJECTID || ' ' || pro.PROJECTNAME AS SELECT_PROJECTLIST,      cont.UPFILE AS UPFILE,      cont.FILEFLAG AS FILEFLAG       FROM      ALP_CONTRACT cont    LEFT OUTER JOIN      ALP_CONTRACTOR cust    ON      cont.CONTRACTOR_NO = cust.CONTRACTOR_NO    LEFT OUTER JOIN      ALP_PROJECT pro    ON      cont.PROJECTID = pro.PROJECTID    WHERE      cont.CONT_TYPE = ?         and       TO_DATE(?,'yyyy/mm/dd') <= CONT_TO           and       TO_DATE(?,'yyyy/mm/dd') >= CONT_FROM                   ORDER BY      CONTRACT_NO desc   
+[2022/07/21 09:52:08 246][DEBUG][PreparedStatement] {pstm-112295} Parameters: [0, 2022/06/07, 2022/06/07]
+[2022/07/21 09:52:08 246][DEBUG][PreparedStatement] {pstm-112295} Types: [java.lang.String, java.lang.String, java.lang.String]
+[2022/07/21 09:52:08 248][DEBUG][ResultSet] {rset-112296} ResultSet
+[2022/07/21 09:52:08 249][DEBUG][ResultSet] {rset-112296} Header: [CONTRACT_NO, CONT_NAME, CONT_NICK, CONT_TYPE, CONTRACTOR_NO, SELECT_CONTRACTORLIST, CONT_FROM, CONT_TO, CONT_MEMO, PROJECTID, PROJECTNAME, SELECT_PROJECTLIST, UPFILE, FILEFLAG]
+[2022/07/21 09:52:08 249][DEBUG][ResultSet] {rset-112296} Result: [T2228504, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）速水_ラディアント
+, JICA有償資金協力システム米ドル建て借款の製造工程対応（アルファ）速水_ラディアント, 0, C1053, C1053 ラディアント・ソリューションズ, 2022/06/01, 2022/06/30, BP氏名：速水大地
+契約金額：680,000円/月(固定), P22100301, JICA(NST), P22100301 JICA(NST), null, null]
+[2022/07/21 09:52:08 249][DEBUG][ResultSet] {rset-112296} Result: [T2226A01, 年金システム改修_半田_サイア, 年金システム改修_半田_サイア, 0, C2026, C2026 株式会社サイア, 2022/05/01, 2022/07/31, BP氏名：半田哲司
+ 契約金額：
+ ・80時間以下----0
+ ・80～150時間--3860円×80時間を超えた時間数
+ ・150時間以上--270,200円, P15000001, 営業専任案件, P15000001 営業専任案件, T2226A0120220613165705.pdf, 1]
+[2022/07/21 09:52:08 249][DEBUG][ResultSet] {rset-112296} Result: [T2225C01, OMC基盤2022年4月以降(AC502)_佐藤_アレス, OMC基盤2022年4月以降(AC502)_佐藤_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：佐藤奈美
+契約金額：480,000円
+超過控除：(150-190/3,200円-2,526円), P19100701, ＯＭＣ, P19100701 ＯＭＣ, T2225C0120220603134847.pdf, 1]
+[2022/07/21 09:52:08 250][DEBUG][ResultSet] {rset-112296} Result: [T2225B01, JICA有償資金協力システム米ドル建て借款の製造工程対応_清水_エービーシー・ジャパン, JICA有償資金協力システム米ドル建て借款の製造工程対応_清水_エービーシー・ジャパン, 0, C2095, C2095 株式会社エービーシー・ジャパン, 2022/06/01, 2022/06/30, BP氏名：清水 文彦
+契約金額：630,000円/月, P22100301, JICA(NST), P22100301 JICA(NST), T2225B0120220527145953.pdf, 1]
+[2022/07/21 09:52:08 250][DEBUG][ResultSet] {rset-112296} Result: [T2225A01, FY22伝票レス開発作業支援6月に関する請負契約_佐藤_テックビズ, FY22伝票レス開発作業支援6月に関する請負契約_佐藤_テックビズ, 0, C2085, C2085 テックビズ, 2022/06/01, 2022/06/30, BP氏名：佐藤信吾
+契約金額：740,000円
+超過控除：(140-200/5,280-3,700)
+※4～6月延長, P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T2225A0120220603164146.pdf, 1]
+[2022/07/21 09:52:08 250][DEBUG][ResultSet] {rset-112296} Result: [T2225801, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井_アレス, 明治安田生命保険相互会社様向けシステム開発支援_濱田・矢筈野・坂井_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：濱田健太/矢筈野颯/坂井勇太
+契約金額：超過控除(140-200/真ん中割)
+濱田：660,000円(3,880)
+矢筈野：610,000円(3,580)
+坂井：620,000円(3,640)
+, P15103101, DTS案件, P15103101 DTS案件, T222580120220603135525.pdf, 1]
+[2022/07/21 09:52:08 250][DEBUG][ResultSet] {rset-112296} Result: [T2225701, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 明治安田生命保険相互会社様向けシステム開発支援_梅澤・立石・平野_アレス, 0, C2065, C2065 アレス, 2022/06/01, 2022/06/30, BP氏名：梅澤忠/立石昌史/平野碧
+契約金額：超過控除(140-200/真ん中割)
+梅澤：590,000円(3,470)
+立石：650,000円(3,823)
+平野：590,000円(3,470), P15103101, DTS案件, P15103101 DTS案件, T222570120220603135548.pdf, 1]
+[2022/07/21 09:52:08 250][DEBUG][ResultSet] {rset-112296} Result: [T2225301, きらやかAP開発に関するSES契約_北谷・小林_アイマックス, きらやかAP開発に関するSES契約_北谷・小林_アイマックス, 0, C2081, C2081 アイマックス, 2022/05/01, 2022/09/30, BP氏名：小林信之
+契約金額：600,000円
+超過控除：(140-180/3,330-4,280)
+-------------------------------------------------
+BP氏名：北谷健二
+契約金額：630,000円
+超過控除：(140-180/4,500-3,500), P20100501, 地銀営業店端末(NTTD中国), P20100501 地銀営業店端末(NTTD中国), T222530120220516154924.pdf, 1]
+[2022/07/21 09:52:08 251][DEBUG][ResultSet] {rset-112296} Result: [T2225201, 中退共現行システム解析作業_金井塚_サイア, 中退共現行システム解析作業_金井塚_サイア, 0, C2026, C2026 株式会社サイア, 2022/04/01, 2022/09/30, BP氏名：金井塚栄
+契約金額：416,000円
+超過控除：(140-180/4,420円-3,440円)
+※超過控除は62万を時間幅で割った金額, P15000001, 営業専任案件, P15000001 営業専任案件, T222520120220513131921.pdf, 1]
+[2022/07/21 09:52:08 251][DEBUG][ResultSet] {rset-112296} Result: [T2224C01, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎, 全オン保守及び農中ビジネス等に対する支援契約（2022年度4月）_篠崎, 0, C2034, C2034 篠崎　泰徳, 2022/04/01, 2022/09/30, BP氏名：篠崎泰徳
+契約金額：670,000円
+超過控除：(150-200/3,350-4,466), P15100501, JASTEM新システム, P15100501 JASTEM新システム, T2224C0120220708134520.pdf, 1]
+[2022/07/21 09:52:08 251][DEBUG][ApDetailListBLogic] 正常終了
+[2022/07/21 09:52:08 251][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/07/21 09:52:08 252][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/07/21 09:52:08 269][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_contListSCR.do
+[2022/07/21 09:52:08 269][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.contract.AcContListForm@21901972, {})
+[2022/07/21 09:52:08 269][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 270][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 270][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/07/21 09:52:08 270][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'

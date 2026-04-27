@@ -1,0 +1,11 @@
+[2023/02/24 01:00:00] [batchTaskExecutor-7] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/17 01:00:01] [batchTaskExecutor-5] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/18 01:00:00] [batchTaskExecutor-6] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/19 01:00:39] [batchTaskExecutor-8] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/20 01:00:01] [batchTaskExecutor-9] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/21 01:00:00] [batchTaskExecutor-10] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/22 01:00:02] [batchTaskExecutor-3] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+[2023/02/23 01:00:01] [batchTaskExecutor-4] [c.a.b.a.ApAdsPwCheckerBLogic] [ERROR] 失効メール送信 ユーザ：testuser
+
+使用コマンド
+cat alphabatch.* | grep "ERROR" | grep "失効メール送 信" | grep "testuser" > error2.log

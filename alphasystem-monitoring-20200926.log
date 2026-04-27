@@ -1,0 +1,20 @@
+date:2020-09-26 14:32:24	X-Track:579e60edb5db4ebab1ae7ca43760b755	level:ERROR	message:[e.xx.fw.9002] 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: ORA-00942: 表またはビューが存在しません。
+
+### The error may exist in com/alphacmc/alphasystem/domain/repository/skill/SkillBaseRepository.xml
+### The error may involve com.alphacmc.alphasystem.domain.repository.skill.SkillBaseRepository.selectSkillBase-Inline
+### The error occurred while setting parameters
+### SQL: SELECT scode, user_name, sex, birthday, address, station, school_career, qualifications           FROM (             SELECT us.scode, user_name, sex, birthday, address, station, school_career, qualifications               FROM alp_user us               LEFT JOIN alp_skillbase bs               ON us.scode = bs.scode) WHERE scode = ?
+### Cause: java.sql.SQLSyntaxErrorException: ORA-00942: 表またはビューが存在しません。
+
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: ORA-00942: 表またはビューが存在しません。
+date:2020-09-26 14:32:33	X-Track:8c44766000764479b308c2a1674497ec	level:ERROR	message:[e.xx.fw.9002] 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: ORA-00942: 表またはビューが存在しません。
+
+### The error may exist in com/alphacmc/alphasystem/domain/repository/skill/SkillBaseRepository.xml
+### The error may involve com.alphacmc.alphasystem.domain.repository.skill.SkillBaseRepository.selectSkillBase-Inline
+### The error occurred while setting parameters
+### SQL: SELECT scode, user_name, sex, birthday, address, station, school_career, qualifications           FROM (             SELECT us.scode, user_name, sex, birthday, address, station, school_career, qualifications               FROM alp_user us               LEFT JOIN alp_skillbase bs               ON us.scode = bs.scode) WHERE scode = ?
+### Cause: java.sql.SQLSyntaxErrorException: ORA-00942: 表またはビューが存在しません。
+
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: ORA-00942: 表またはビューが存在しません。

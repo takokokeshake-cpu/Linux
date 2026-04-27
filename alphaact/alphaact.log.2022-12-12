@@ -1,0 +1,167 @@
+[2022/12/12 09:14:53 977][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/12/12 09:14:53 980][INFO][ApAuthenticationController] user=mogik has role=alphaAccount
+[2022/12/12 09:14:53 980][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/12/12 09:14:53 981][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/12 09:14:53 981][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@1c2dfe4}
+[2022/12/12 09:14:53 981][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:14:53 981][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/12 09:14:53 981][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:14:53 982][DEBUG][AcStartBLogic] ユーザ:mogik
+[2022/12/12 09:14:53 982][DEBUG][AcStartBLogic] ロール:3
+[2022/12/12 09:14:53 982][DEBUG][Connection] {conn-132019} Connection
+[2022/12/12 09:14:53 982][DEBUG][Connection] {conn-132019} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:14:53 983][DEBUG][PreparedStatement] {pstm-132020} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:14:53 983][DEBUG][PreparedStatement] {pstm-132020} Parameters: [mogik]
+[2022/12/12 09:14:53 983][DEBUG][PreparedStatement] {pstm-132020} Types: [java.lang.String]
+[2022/12/12 09:14:53 991][DEBUG][ResultSet] {rset-132021} ResultSet
+[2022/12/12 09:14:53 991][DEBUG][ResultSet] {rset-132021} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/12/12 09:14:53 991][DEBUG][ResultSet] {rset-132021} Result: [74, mogik, 粒良 聖子, 2, 2022-11-25 00:00:09.0]
+[2022/12/12 09:14:53 992][DEBUG][AcStartBLogic] SCODE:74
+[2022/12/12 09:14:53 992][DEBUG][AcStartBLogic] ユーザID:mogik
+[2022/12/12 09:14:53 992][DEBUG][AcStartBLogic] ユーザName:粒良 聖子
+[2022/12/12 09:14:53 993][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/12/12 09:14:53 993][DEBUG][Connection] {conn-132022} Connection
+[2022/12/12 09:14:53 993][DEBUG][Connection] {conn-132022} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:14:53 993][DEBUG][PreparedStatement] {pstm-132023} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:14:53 993][DEBUG][PreparedStatement] {pstm-132023} Parameters: [mogik]
+[2022/12/12 09:14:53 994][DEBUG][PreparedStatement] {pstm-132023} Types: [java.lang.String]
+[2022/12/12 09:14:53 996][INFO][AcStartBLogic] ユーザ：mogik ログイン
+[2022/12/12 09:14:53 996][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:14:53 997][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:30 636][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/
+[2022/12/12 09:15:30 677][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/12/12 09:15:30 678][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/12/12 09:15:30 678][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/12 09:15:30 678][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@1c2dfe4}
+[2022/12/12 09:15:30 678][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:30 678][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/12 09:15:30 679][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:15:30 679][DEBUG][AcStartBLogic] ユーザ:mogik
+[2022/12/12 09:15:30 679][DEBUG][AcStartBLogic] ロール:3
+[2022/12/12 09:15:30 679][DEBUG][Connection] {conn-132024} Connection
+[2022/12/12 09:15:30 680][DEBUG][Connection] {conn-132024} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:15:30 680][DEBUG][PreparedStatement] {pstm-132025} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:15:30 680][DEBUG][PreparedStatement] {pstm-132025} Parameters: [mogik]
+[2022/12/12 09:15:30 680][DEBUG][PreparedStatement] {pstm-132025} Types: [java.lang.String]
+[2022/12/12 09:15:30 681][DEBUG][ResultSet] {rset-132026} ResultSet
+[2022/12/12 09:15:30 682][DEBUG][ResultSet] {rset-132026} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/12/12 09:15:30 682][DEBUG][ResultSet] {rset-132026} Result: [74, mogik, 粒良 聖子, 2, 2022-12-12 00:14:53.0]
+[2022/12/12 09:15:30 682][DEBUG][AcStartBLogic] SCODE:74
+[2022/12/12 09:15:30 683][DEBUG][AcStartBLogic] ユーザID:mogik
+[2022/12/12 09:15:30 683][DEBUG][AcStartBLogic] ユーザName:粒良 聖子
+[2022/12/12 09:15:30 683][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/12/12 09:15:30 683][DEBUG][Connection] {conn-132027} Connection
+[2022/12/12 09:15:30 683][DEBUG][Connection] {conn-132027} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:15:30 684][DEBUG][PreparedStatement] {pstm-132028} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:15:30 684][DEBUG][PreparedStatement] {pstm-132028} Parameters: [mogik]
+[2022/12/12 09:15:30 684][DEBUG][PreparedStatement] {pstm-132028} Types: [java.lang.String]
+[2022/12/12 09:15:30 685][INFO][AcStartBLogic] ユーザ：mogik ログイン
+[2022/12/12 09:15:30 686][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:15:30 686][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:44 452][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/
+[2022/12/12 09:15:44 489][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/12/12 09:15:44 490][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/12/12 09:15:44 490][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/12 09:15:44 490][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@1c2dfe4}
+[2022/12/12 09:15:44 490][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:44 490][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/12 09:15:44 490][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:15:44 490][DEBUG][AcStartBLogic] ユーザ:mogik
+[2022/12/12 09:15:44 490][DEBUG][AcStartBLogic] ロール:3
+[2022/12/12 09:15:44 491][DEBUG][Connection] {conn-132029} Connection
+[2022/12/12 09:15:44 491][DEBUG][Connection] {conn-132029} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:15:44 491][DEBUG][PreparedStatement] {pstm-132030} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:15:44 491][DEBUG][PreparedStatement] {pstm-132030} Parameters: [mogik]
+[2022/12/12 09:15:44 491][DEBUG][PreparedStatement] {pstm-132030} Types: [java.lang.String]
+[2022/12/12 09:15:44 492][DEBUG][ResultSet] {rset-132031} ResultSet
+[2022/12/12 09:15:44 492][DEBUG][ResultSet] {rset-132031} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/12/12 09:15:44 492][DEBUG][ResultSet] {rset-132031} Result: [74, mogik, 粒良 聖子, 2, 2022-12-12 00:15:30.0]
+[2022/12/12 09:15:44 493][DEBUG][AcStartBLogic] SCODE:74
+[2022/12/12 09:15:44 493][DEBUG][AcStartBLogic] ユーザID:mogik
+[2022/12/12 09:15:44 493][DEBUG][AcStartBLogic] ユーザName:粒良 聖子
+[2022/12/12 09:15:44 493][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/12/12 09:15:44 493][DEBUG][Connection] {conn-132032} Connection
+[2022/12/12 09:15:44 493][DEBUG][Connection] {conn-132032} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:15:44 494][DEBUG][PreparedStatement] {pstm-132033} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:15:44 494][DEBUG][PreparedStatement] {pstm-132033} Parameters: [mogik]
+[2022/12/12 09:15:44 494][DEBUG][PreparedStatement] {pstm-132033} Types: [java.lang.String]
+[2022/12/12 09:15:44 495][INFO][AcStartBLogic] ユーザ：mogik ログイン
+[2022/12/12 09:15:44 496][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:15:44 496][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:50 971][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/
+[2022/12/12 09:15:51 030][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/welcome.do
+[2022/12/12 09:15:51 030][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/welcome] ***
+[2022/12/12 09:15:51 031][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/12 09:15:51 031][DEBUG][ApBLogicAction] BLogicParams:{uvo=jp.co.alphacmc.alphaact.common.ApUVO@1c2dfe4}
+[2022/12/12 09:15:51 031][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:51 031][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/12 09:15:51 031][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:15:51 032][DEBUG][AcStartBLogic] ユーザ:mogik
+[2022/12/12 09:15:51 032][DEBUG][AcStartBLogic] ロール:3
+[2022/12/12 09:15:51 032][DEBUG][Connection] {conn-132034} Connection
+[2022/12/12 09:15:51 032][DEBUG][Connection] {conn-132034} Preparing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:15:51 033][DEBUG][PreparedStatement] {pstm-132035} Executing Statement:     SELECT SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN    FROM ALP_USER    WHERE USER_ID = ? AND RETIEREMENT IS NULL   
+[2022/12/12 09:15:51 033][DEBUG][PreparedStatement] {pstm-132035} Parameters: [mogik]
+[2022/12/12 09:15:51 033][DEBUG][PreparedStatement] {pstm-132035} Types: [java.lang.String]
+[2022/12/12 09:15:51 034][DEBUG][ResultSet] {rset-132036} ResultSet
+[2022/12/12 09:15:51 034][DEBUG][ResultSet] {rset-132036} Header: [SCODE, USER_ID, USER_NAME, AUTH, LAST_LOGIN]
+[2022/12/12 09:15:51 035][DEBUG][ResultSet] {rset-132036} Result: [74, mogik, 粒良 聖子, 2, 2022-12-12 00:15:44.0]
+[2022/12/12 09:15:51 035][DEBUG][AcStartBLogic] SCODE:74
+[2022/12/12 09:15:51 035][DEBUG][AcStartBLogic] ユーザID:mogik
+[2022/12/12 09:15:51 036][DEBUG][AcStartBLogic] ユーザName:粒良 聖子
+[2022/12/12 09:15:51 036][DEBUG][AcStartBLogic] ユーザAuth:2
+[2022/12/12 09:15:51 036][DEBUG][Connection] {conn-132037} Connection
+[2022/12/12 09:15:51 036][DEBUG][Connection] {conn-132037} Preparing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:15:51 036][DEBUG][PreparedStatement] {pstm-132038} Executing Statement:      UPDATE ALP_USER SET LAST_LOGIN = sysdate     WHERE USER_ID = ?   
+[2022/12/12 09:15:51 037][DEBUG][PreparedStatement] {pstm-132038} Parameters: [mogik]
+[2022/12/12 09:15:51 037][DEBUG][PreparedStatement] {pstm-132038} Types: [java.lang.String]
+[2022/12/12 09:15:51 040][INFO][AcStartBLogic] ユーザ：mogik ログイン
+[2022/12/12 09:15:51 040][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.AcStartBLogic]. ***
+[2022/12/12 09:15:51 040][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:52 495][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billList_schBLC.do
+[2022/12/12 09:15:52 497][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@13da500e, {r=[Ljava.lang.String;@17e5d6ad, startIndex=[Ljava.lang.String;@52e75a35, bill_type=[Ljava.lang.String;@2264f6e1, add_bill_no=[Ljava.lang.String;@63ff8883, option=[Ljava.lang.String;@5a967aef})
+[2022/12/12 09:15:52 498][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/12/12 09:15:52 498][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/12/12 09:15:52 498][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/12/12 09:15:52 498][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/12/12 09:15:52 499][DEBUG][ConvertUtils] Convert string '' to class 'java.lang.String'
+[2022/12/12 09:15:52 499][DEBUG][StringConverter] Converting 'String' value '' to type 'String'
+[2022/12/12 09:15:52 499][DEBUG][ConvertUtils] Convert string '0' to class 'java.lang.String'
+[2022/12/12 09:15:52 500][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/12/12 09:15:52 500][WARN][ValidatorResources] Form '/ac_billList_schBLC' not found for locale 'ja'
+[2022/12/12 09:15:52 501][DEBUG][ApBLogicAction] *** doExecute() called. action path=[/ac_billList_schBLC] ***
+[2022/12/12 09:15:52 502][DEBUG][ApBLogicAction] *** BLogicParams is prepared. ***
+[2022/12/12 09:15:52 502][DEBUG][ApBLogicAction] BLogicParams:{startIndex=0, bill_date=null, search_ym=null, confirm_date=null, bill_type=0, row=10, add_bill_no=, uvo=jp.co.alphacmc.alphaact.common.ApUVO@1c2dfe4, option=0}
+[2022/12/12 09:15:52 502][DEBUG][ApBLogicAction] *** starting blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:52 502][DEBUG][ApBLogicAction] *** doExecuteBLogic() called. ***
+[2022/12/12 09:15:52 502][DEBUG][ApBLogicAction] *** Starting blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/12/12 09:15:52 502][DEBUG][ApDetailListBLogic] startIndexName=startIndex
+[2022/12/12 09:15:52 503][DEBUG][ApDetailListBLogic] totalCountName=totalCount
+[2022/12/12 09:15:52 503][DEBUG][ApDetailListBLogic] listName=dispList
+[2022/12/12 09:15:52 503][DEBUG][Connection] {conn-132039} Connection
+[2022/12/12 09:15:52 503][DEBUG][Connection] {conn-132039} Preparing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2022/12/12 09:15:52 504][DEBUG][PreparedStatement] {pstm-132040} Executing Statement:      SELECT       COUNT(*)     FROM (       SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '0'     AND      CONFIRM_DATE IS NULL     union all        SELECT         bi.BILL_NO as BILL_NO       FROM      ALP_BILLRECIPT bi    WHERE      BILL_TYPE = ?     AND      ? = '1'     AND      BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')    )    
+[2022/12/12 09:15:52 504][DEBUG][PreparedStatement] {pstm-132040} Parameters: [0, 0, 0, 0, null]
+[2022/12/12 09:15:52 504][DEBUG][PreparedStatement] {pstm-132040} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, null]
+[2022/12/12 09:15:52 513][DEBUG][ResultSet] {rset-132041} ResultSet
+[2022/12/12 09:15:52 513][DEBUG][ResultSet] {rset-132041} Header: [COUNT(*)]
+[2022/12/12 09:15:52 513][DEBUG][ResultSet] {rset-132041} Result: [3]
+[2022/12/12 09:15:52 514][DEBUG][Connection] {conn-132042} Connection
+[2022/12/12 09:15:52 514][DEBUG][Connection] {conn-132042} Preparing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2022/12/12 09:15:52 515][DEBUG][PreparedStatement] {pstm-132043} Executing Statement:      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '0'   AND    CONFIRM_DATE IS NULL   union all      SELECT       bi.BILL_NO AS BILL_NO,       bi.CONTRACT_NO AS CONTRACT_NO,    NVL(co.CONT_NICK, co.CONT_NAME) || '(' || TO_CHAR(CONT_FROM, 'YY/MM') || '-' ||  TO_CHAR(CONT_TO, 'YY/MM') || ')' AS CONT_NICK,    bi.BILL_TYPE AS BILL_TYPE,    TO_CHAR(bi.BILL_DATE, 'yyyy/mm/dd') AS BILL_DATE,    TO_CHAR(bi.COMPLETE_DATE, 'yyyy/mm/dd') AS COMPLETE_DATE,    TO_CHAR(bi.CONFIRM_DATE, 'yyyy/mm/dd') AS CONFIRM_DATE,    bi.AMOUNT AS AMOUNT,    bi.BILL_MEMO AS BILL_MEMO,    bi.FILEFLAG AS FILEFLAG,    bi.UPFILE  AS UPFILE     FROM    ALP_BILLRECIPT bi  LEFT OUTER JOIN    ALP_CONTRACT co  ON     bi.CONTRACT_NO = co.CONTRACT_NO  WHERE    BILL_TYPE = ?   AND    ? = '1'   AND    BILL_DATE >= TO_DATE(?, 'yyyy/mm/dd')  ORDER BY    BILL_DATE DESC     
+[2022/12/12 09:15:52 515][DEBUG][PreparedStatement] {pstm-132043} Parameters: [0, 0, 0, 0, null]
+[2022/12/12 09:15:52 515][DEBUG][PreparedStatement] {pstm-132043} Types: [java.lang.String, java.lang.String, java.lang.String, java.lang.String, null]
+[2022/12/12 09:15:52 534][DEBUG][ResultSet] {rset-132044} ResultSet
+[2022/12/12 09:15:52 534][DEBUG][ResultSet] {rset-132044} Header: [BILL_NO, CONTRACT_NO, CONT_NICK, BILL_TYPE, BILL_DATE, COMPLETE_DATE, CONFIRM_DATE, AMOUNT, BILL_MEMO, FILEFLAG, UPFILE]
+[2022/12/12 09:15:52 534][DEBUG][ResultSet] {rset-132044} Result: [B2218C0002, T2218C00, データ推進室DPM1部_Crois体制移行_別宮(22/07-22/09), 0, 2022/08/31, 2022/10/14, null, 880000, null, 1, 御請求書（2022年8月_アルファ_別宮).pdf]
+[2022/12/12 09:15:52 534][DEBUG][ResultSet] {rset-132044} Result: [B2219D0001, T2219D00, CiMA運用データ基盤222_佐藤(22/08-22/09), 0, 2022/08/31, 2022/10/17, null, 277200, null, 1, 御請求書（2022年8月_アルファ_日本テクノウエア).pdf]
+[2022/12/12 09:15:52 535][DEBUG][ResultSet] {rset-132044} Result: [B221910001, T2219100, 光回線サービスに関連する基幹業務システム開発_西野宮(22/08-22/08), 0, 2022/08/31, 2022/10/07, null, 627000, null, 1, 御請求書（2022年8月_光回線サービス).pdf]
+[2022/12/12 09:15:52 535][DEBUG][ApDetailListBLogic] 正常終了
+[2022/12/12 09:15:52 535][DEBUG][ApBLogicAction] *** Finished blogic[jp.co.alphacmc.alphautils.web.blogic.ApDetailListBLogic]. ***
+[2022/12/12 09:15:52 535][DEBUG][ApBLogicAction] *** finished blogic action[jp.co.alphacmc.alphautils.web.action.ApBLogicAction] ***
+[2022/12/12 09:15:52 694][DEBUG][ApAuthenticationController] call isAuthenticated pathInfo=/ac_billListSCR.do
+[2022/12/12 09:15:52 694][DEBUG][BeanUtils] BeanUtils.populate(jp.co.alphacmc.alphaact.db.web.bill.AcBillListForm@13da500e, {})
+[2022/12/12 09:15:52 695][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/12/12 09:15:52 695][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/12/12 09:15:52 695][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'
+[2022/12/12 09:15:52 696][DEBUG][StringConverter] Converting 'String' value '0' to type 'String'

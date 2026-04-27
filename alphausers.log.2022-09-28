@@ -1,0 +1,12 @@
+2022-09-28 08:04:44,483 (ApAuthenticationController.java:106) user=kawakami has role=alphaUser
+2022-09-28 08:04:44,494 (AcStartBLogic.java:96) ユーザ：kawakami ログイン
+2022-09-28 08:04:50,033 (ValidatorResources.java:511) Form '/userPwUpdateSCR' not found for locale 'ja'
+2022-09-28 08:05:21,456 (ApADSUtils.java:188) ADS Disconnected
+2022-09-28 08:05:21,466 (UserPwUpdate.java:77) ユーザＩＤ [kawakami] パスワード変更完了
+2022-09-28 08:05:32,582 (ValidatorResources.java:511) Form '/userSDPreBLC' not found for locale 'ja'
+2022-09-28 08:05:32,585 (SalaryDetailPreBLogic.java:98) RequestURL=http://alphaweb.alphacmc.com/alphausers/userSDPreBLC.do
+2022-09-28 08:05:32,587 (SalaryDetailPreBLogic.java:98) RequestURL=http://alphaweb.alphacmc.com/alphausers/userSDPreBLC.do
+2022-09-28 08:05:32,594 (ValidatorResources.java:511) Form '/userSDDLSCR' not found for locale 'ja'
+2022-09-28 08:05:41,581 (ValidatorResources.java:511) Form '/userInfoBLC' not found for locale 'ja'
+2022-09-28 08:05:41,599 (ApADSUtils.java:188) ADS Disconnected
+2022-09-28 08:05:41,601 (ValidatorResources.java:511) Form '/userInfoSCR' not found for locale 'ja'

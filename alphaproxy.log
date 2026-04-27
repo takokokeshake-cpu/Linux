@@ -1,0 +1,18 @@
+[2020.09.25,11:23:24,196],ApAuthenticationController.java:105,[INFO],user=mogik has role=alphaAccount
+[2020.09.25,11:23:24,198],ApAuthenticationController.java:105,[INFO],user=mogik has role=alphaSystem
+[2020.09.25,11:23:24,267],AcStartBLogic.java:96,[INFO],ユーザ：mogik ログイン
+[2020.09.25,11:23:25,434],ValidatorResources.java:511,[WARN],Form '/traffic_SrcBLC' not found for locale 'ja'
+[2020.09.25,11:23:25,434],RetBLogicI.java:127,[DEBUG],search_status:null
+[2020.09.25,11:23:25,435],RetBLogicI.java:196,[DEBUG],userid:mogik
+[2020.09.25,11:23:25,474],ValidatorResources.java:511,[WARN],Form '/ac_traffic' not found for locale 'ja'
+[2020.09.25,11:23:57,524],ValidatorResources.java:511,[WARN],Form '/traffic_AddFormClear' not found for locale 'ja'
+[2020.09.25,11:23:57,525],AddFormClearBLogic.java:74,[DEBUG],uvo.getUserid:mogik
+[2020.09.25,11:23:57,538],AddFormClearBLogic.java:109,[DEBUG],projectlist:22
+[2020.09.25,11:25:13,195],AddBLogic.java:91,[DEBUG],ck_ymd:0
+[2020.09.25,11:25:13,196],AddBLogic.java:103,[DEBUG],sinsei_ymd:2020-09-30 00:00:00
+[2020.09.25,11:25:13,196],AddBLogic.java:110,[DEBUG],プロジェクトID:P98000001
+[2020.09.25,11:25:13,197],AddBLogic.java:116,[DEBUG],プロジェクト名:null
+[2020.09.25,11:25:13,203],AddBLogic.java:233,[DEBUG],SQLID[traffic.ADD_TRAFFIC]登録完了
+[2020.09.25,11:25:13,204],ValidatorResources.java:511,[WARN],Form '/traffic_AddFormClear' not found for locale 'ja'
+[2020.09.25,11:25:13,204],AddFormClearBLogic.java:74,[DEBUG],uvo.getUserid:mogik
+[2020.09.25,11:25:13,205],AddFormClearBLogic.java:109,[DEBUG],projectlist:22
